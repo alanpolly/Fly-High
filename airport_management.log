@@ -1,0 +1,1601 @@
+2025-11-26 22:43:22,690 - __main__ - INFO - ============================================================
+2025-11-26 22:43:22,690 - __main__ - INFO - Starting Airport Management System
+2025-11-26 22:43:22,690 - __main__ - INFO - ============================================================
+2025-11-26 22:43:22,690 - __main__ - INFO - Database: airport_management_base
+2025-11-26 22:43:22,691 - __main__ - INFO - Host: localhost
+2025-11-26 22:43:22,691 - __main__ - INFO - User: root
+2025-11-26 22:43:22,691 - __main__ - INFO - ============================================================
+2025-11-26 22:43:26,986 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-26 22:43:26,987 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 22:43:27,001 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 22:43:27,474 - __main__ - INFO - ============================================================
+2025-11-26 22:43:27,475 - __main__ - INFO - Starting Airport Management System
+2025-11-26 22:43:27,475 - __main__ - INFO - ============================================================
+2025-11-26 22:43:27,475 - __main__ - INFO - Database: airport_management_base
+2025-11-26 22:43:27,475 - __main__ - INFO - Host: localhost
+2025-11-26 22:43:27,475 - __main__ - INFO - User: root
+2025-11-26 22:43:27,476 - __main__ - INFO - ============================================================
+2025-11-26 22:43:31,616 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 22:43:31,619 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:12:57,417 - __main__ - INFO - ============================================================
+2025-11-26 23:12:57,418 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:12:57,418 - __main__ - INFO - ============================================================
+2025-11-26 23:12:57,418 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:12:57,418 - __main__ - INFO - Host: localhost
+2025-11-26 23:12:57,418 - __main__ - INFO - User: root
+2025-11-26 23:12:57,419 - __main__ - INFO - ============================================================
+2025-11-26 23:12:57,765 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-26 23:12:57,765 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 23:12:57,788 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:12:58,241 - __main__ - INFO - ============================================================
+2025-11-26 23:12:58,241 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:12:58,241 - __main__ - INFO - ============================================================
+2025-11-26 23:12:58,242 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:12:58,242 - __main__ - INFO - Host: localhost
+2025-11-26 23:12:58,242 - __main__ - INFO - User: root
+2025-11-26 23:12:58,242 - __main__ - INFO - ============================================================
+2025-11-26 23:12:58,340 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:12:58,345 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:16:02,200 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:16:02,200 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:16:02,201 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:16:02,836 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:16:03,345 - __main__ - INFO - ============================================================
+2025-11-26 23:16:03,345 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:16:03,345 - __main__ - INFO - ============================================================
+2025-11-26 23:16:03,346 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:16:03,346 - __main__ - INFO - Host: localhost
+2025-11-26 23:16:03,346 - __main__ - INFO - User: root
+2025-11-26 23:16:03,346 - __main__ - INFO - ============================================================
+2025-11-26 23:16:03,479 - __main__ - ERROR - [ERROR] Failed to create connection pool: 1049 (42000): Unknown database 'airport_management_base'
+2025-11-26 23:16:03,498 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:16:03,501 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:17:10,084 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\setup_db.py', reloading
+2025-11-26 23:17:10,709 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:17:11,289 - __main__ - INFO - ============================================================
+2025-11-26 23:17:11,289 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:17:11,289 - __main__ - INFO - ============================================================
+2025-11-26 23:17:11,290 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:17:11,290 - __main__ - INFO - Host: localhost
+2025-11-26 23:17:11,290 - __main__ - INFO - User: root
+2025-11-26 23:17:11,290 - __main__ - INFO - ============================================================
+2025-11-26 23:17:11,399 - __main__ - ERROR - [ERROR] Failed to create connection pool: 1049 (42000): Unknown database 'airport_management_base'
+2025-11-26 23:17:11,425 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:17:11,428 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:17:24,135 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\types.py', reloading
+2025-11-26 23:17:24,544 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:17:25,000 - __main__ - INFO - ============================================================
+2025-11-26 23:17:25,000 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:17:25,000 - __main__ - INFO - ============================================================
+2025-11-26 23:17:25,000 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:17:25,001 - __main__ - INFO - Host: localhost
+2025-11-26 23:17:25,001 - __main__ - INFO - User: root
+2025-11-26 23:17:25,001 - __main__ - INFO - ============================================================
+2025-11-26 23:17:25,074 - __main__ - ERROR - [ERROR] Failed to create connection pool: 1049 (42000): Unknown database 'airport_management_base'
+2025-11-26 23:17:25,097 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:17:25,101 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:17:26,685 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\setup_db.py', reloading
+2025-11-26 23:17:26,685 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\setup_db.py', reloading
+2025-11-26 23:17:26,686 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\setup_db.py', reloading
+2025-11-26 23:17:27,198 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:17:27,647 - __main__ - INFO - ============================================================
+2025-11-26 23:17:27,647 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:17:27,647 - __main__ - INFO - ============================================================
+2025-11-26 23:17:27,648 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:17:27,648 - __main__ - INFO - Host: localhost
+2025-11-26 23:17:27,649 - __main__ - INFO - User: root
+2025-11-26 23:17:27,649 - __main__ - INFO - ============================================================
+2025-11-26 23:17:27,719 - __main__ - ERROR - [ERROR] Failed to create connection pool: 1049 (42000): Unknown database 'airport_management_base'
+2025-11-26 23:17:27,739 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:17:27,742 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:23:44,667 - __main__ - INFO - ============================================================
+2025-11-26 23:23:44,668 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:23:44,668 - __main__ - INFO - ============================================================
+2025-11-26 23:23:44,668 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:23:44,668 - __main__ - INFO - Host: localhost
+2025-11-26 23:23:44,668 - __main__ - INFO - User: root
+2025-11-26 23:23:44,669 - __main__ - INFO - ============================================================
+2025-11-26 23:23:44,801 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-26 23:23:44,801 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 23:23:44,813 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:23:45,235 - __main__ - INFO - ============================================================
+2025-11-26 23:23:45,236 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:23:45,236 - __main__ - INFO - ============================================================
+2025-11-26 23:23:45,236 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:23:45,236 - __main__ - INFO - Host: localhost
+2025-11-26 23:23:45,236 - __main__ - INFO - User: root
+2025-11-26 23:23:45,237 - __main__ - INFO - ============================================================
+2025-11-26 23:23:45,351 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:23:45,354 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:23:59,813 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:23:59] "GET / HTTP/1.1" 200 -
+2025-11-26 23:24:00,416 - __main__ - WARNING - 404 Error: http://127.0.0.1:5000/favicon.ico
+2025-11-26 23:24:00,417 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-26 23:24:03,822 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:03] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-26 23:24:07,180 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:07] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:24:22,593 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:22] "[32mPOST /register/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:24:22,604 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:22] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:24:40,615 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:40] "[32mPOST /register/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:24:40,630 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:24:40] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:25:32,907 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:25:32] "[32mPOST /register/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:25:32,921 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:25:32] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:28:02,222 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:28:02] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:28:04,606 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:28:04] "GET / HTTP/1.1" 200 -
+2025-11-26 23:28:07,478 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:28:07] "GET /register/employee HTTP/1.1" 200 -
+2025-11-26 23:28:39,297 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:28:39] "[32mPOST /register/employee HTTP/1.1[0m" 302 -
+2025-11-26 23:28:39,313 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:28:39] "GET /register/employee HTTP/1.1" 200 -
+2025-11-26 23:35:14,053 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-11-26 23:35:14,060 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\app.py', reloading
+2025-11-26 23:35:14,096 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-11-26 23:35:14,110 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-11-26 23:35:14,515 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:35:14,954 - __main__ - INFO - ============================================================
+2025-11-26 23:35:14,954 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:35:14,955 - __main__ - INFO - ============================================================
+2025-11-26 23:35:14,955 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:35:14,955 - __main__ - INFO - Host: localhost
+2025-11-26 23:35:14,955 - __main__ - INFO - User: root
+2025-11-26 23:35:14,955 - __main__ - INFO - ============================================================
+2025-11-26 23:35:15,085 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:35:15,089 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:36:01,391 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:36:01,392 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:36:02,245 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:36:02,715 - __main__ - INFO - ============================================================
+2025-11-26 23:36:02,715 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:36:02,716 - __main__ - INFO - ============================================================
+2025-11-26 23:36:02,716 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:36:02,716 - __main__ - INFO - Host: localhost
+2025-11-26 23:36:02,716 - __main__ - INFO - User: root
+2025-11-26 23:36:02,716 - __main__ - INFO - ============================================================
+2025-11-26 23:36:02,812 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:36:02,835 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:36:02,838 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:36:19,237 - __main__ - INFO - ============================================================
+2025-11-26 23:36:19,237 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:36:19,237 - __main__ - INFO - ============================================================
+2025-11-26 23:36:19,238 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:36:19,238 - __main__ - INFO - Host: localhost
+2025-11-26 23:36:19,238 - __main__ - INFO - User: root
+2025-11-26 23:36:19,238 - __main__ - INFO - ============================================================
+2025-11-26 23:36:19,331 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:36:19,368 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-26 23:36:19,368 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 23:36:19,382 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:36:19,801 - __main__ - INFO - ============================================================
+2025-11-26 23:36:19,802 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:36:19,802 - __main__ - INFO - ============================================================
+2025-11-26 23:36:19,802 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:36:19,803 - __main__ - INFO - Host: localhost
+2025-11-26 23:36:19,803 - __main__ - INFO - User: root
+2025-11-26 23:36:19,803 - __main__ - INFO - ============================================================
+2025-11-26 23:36:19,893 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:36:19,912 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:36:19,915 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:36:29,842 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:36:29] "GET / HTTP/1.1" 200 -
+2025-11-26 23:36:32,724 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:36:32] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:36:49,553 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:36:49] "[32mPOST /register/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:36:49,565 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:36:49] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:37:16,057 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:37:16] "[32mPOST /register/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:37:16,073 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:37:16] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:37:50,360 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\logging\\__init__.py', reloading
+2025-11-26 23:37:50,485 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:37:50] "[32mPOST /register/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:37:50,485 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\encodings\\cp1252.py', reloading
+2025-11-26 23:37:50,486 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\debug\\__init__.py', reloading
+2025-11-26 23:37:50,486 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\serving.py', reloading
+2025-11-26 23:37:50,487 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\http\\server.py', reloading
+2025-11-26 23:37:50,488 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\socketserver.py', reloading
+2025-11-26 23:37:50,489 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\threading.py', reloading
+2025-11-26 23:37:50,504 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:37:50] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-26 23:37:51,151 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:37:51,647 - __main__ - INFO - ============================================================
+2025-11-26 23:37:51,648 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:37:51,648 - __main__ - INFO - ============================================================
+2025-11-26 23:37:51,648 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:37:51,648 - __main__ - INFO - Host: localhost
+2025-11-26 23:37:51,649 - __main__ - INFO - User: root
+2025-11-26 23:37:51,649 - __main__ - INFO - ============================================================
+2025-11-26 23:37:51,757 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:37:51,782 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:37:51,785 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:37:55,410 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:37:55] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:37:55,501 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:37:55] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-26 23:38:00,667 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:00] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:11,380 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:11] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:15,059 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:15] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:19,324 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:19] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:25,176 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:25] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:35,059 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:35] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:41,241 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:41] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:45,539 - __main__ - ERROR - Checkout error: 'min' is undefined
+2025-11-26 23:38:45,540 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:45] "[32mGET /checkout/1 HTTP/1.1[0m" 302 -
+2025-11-26 23:38:45,562 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:45] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:56,189 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:56] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:38:59,918 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:38:59] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:39:02,816 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:02] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:39:05,298 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:05] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:39:15,795 - __main__ - ERROR - Checkout error: 'min' is undefined
+2025-11-26 23:39:15,797 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:15] "[32mGET /checkout/12 HTTP/1.1[0m" 302 -
+2025-11-26 23:39:15,819 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:15] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:39:32,084 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:32] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:39:49,340 - __main__ - ERROR - Checkout error: 'min' is undefined
+2025-11-26 23:39:49,340 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:49] "[32mGET /checkout/4 HTTP/1.1[0m" 302 -
+2025-11-26 23:39:49,363 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:39:49] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:42:02,179 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:02] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-26 23:42:02,196 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:02] "GET / HTTP/1.1" 200 -
+2025-11-26 23:42:03,841 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:03] "GET / HTTP/1.1" 200 -
+2025-11-26 23:42:04,724 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:04] "GET / HTTP/1.1" 200 -
+2025-11-26 23:42:04,906 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:04] "GET / HTTP/1.1" 200 -
+2025-11-26 23:42:05,094 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:05] "GET / HTTP/1.1" 200 -
+2025-11-26 23:42:05,291 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:05] "GET / HTTP/1.1" 200 -
+2025-11-26 23:42:07,657 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:07] "GET /register/passenger HTTP/1.1" 200 -
+2025-11-26 23:42:10,895 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:10] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-26 23:42:12,673 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:12] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:42:12,695 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:12] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-26 23:42:14,129 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:14] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:42:21,559 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:21] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:42:23,119 - __main__ - ERROR - Checkout error: 'min' is undefined
+2025-11-26 23:42:23,120 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:23] "[32mGET /checkout/4 HTTP/1.1[0m" 302 -
+2025-11-26 23:42:23,145 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:42:23] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:49:47,839 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\errors.py', reloading
+2025-11-26 23:49:48,552 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:49:48,996 - __main__ - INFO - ============================================================
+2025-11-26 23:49:48,997 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:49:48,997 - __main__ - INFO - ============================================================
+2025-11-26 23:49:48,997 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:49:48,997 - __main__ - INFO - Host: localhost
+2025-11-26 23:49:48,997 - __main__ - INFO - User: root
+2025-11-26 23:49:48,997 - __main__ - INFO - ============================================================
+2025-11-26 23:49:49,098 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:49:49,117 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:49:49,121 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:50:58,616 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\defaults.py', reloading
+2025-11-26 23:50:58,640 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\utils.py', reloading
+2025-11-26 23:50:58,669 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\tests.py', reloading
+2025-11-26 23:50:58,710 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\filters.py', reloading
+2025-11-26 23:50:58,757 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\runtime.py', reloading
+2025-11-26 23:50:58,805 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\markupsafe\\__init__.py', reloading
+2025-11-26 23:50:58,841 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\async_utils.py', reloading
+2025-11-26 23:50:58,908 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\nodes.py', reloading
+2025-11-26 23:50:59,327 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:50:59,770 - __main__ - INFO - ============================================================
+2025-11-26 23:50:59,771 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:50:59,771 - __main__ - INFO - ============================================================
+2025-11-26 23:50:59,771 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:50:59,771 - __main__ - INFO - Host: localhost
+2025-11-26 23:50:59,771 - __main__ - INFO - User: root
+2025-11-26 23:50:59,771 - __main__ - INFO - ============================================================
+2025-11-26 23:50:59,866 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:50:59,883 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:50:59,887 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:51:04,175 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:51:04,175 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:51:04,176 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:51:04,985 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:51:05,453 - __main__ - INFO - ============================================================
+2025-11-26 23:51:05,453 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:51:05,454 - __main__ - INFO - ============================================================
+2025-11-26 23:51:05,454 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:51:05,454 - __main__ - INFO - Host: localhost
+2025-11-26 23:51:05,454 - __main__ - INFO - User: root
+2025-11-26 23:51:05,454 - __main__ - INFO - ============================================================
+2025-11-26 23:51:05,550 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:51:05,571 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:51:05,575 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:51:58,213 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\utils.py', reloading
+2025-11-26 23:51:58,246 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\config.py', reloading
+2025-11-26 23:51:58,254 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-11-26 23:51:58,259 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-11-26 23:51:58,261 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-11-26 23:51:58,529 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\typing.py', reloading
+2025-11-26 23:51:58,532 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\sansio\\response.py', reloading
+2025-11-26 23:51:58,545 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\datastructures\\__init__.py', reloading
+2025-11-26 23:51:58,549 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\datastructures\\headers.py', reloading
+2025-11-26 23:51:58,734 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:51:59,154 - __main__ - INFO - ============================================================
+2025-11-26 23:51:59,154 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:51:59,154 - __main__ - INFO - ============================================================
+2025-11-26 23:51:59,154 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:51:59,155 - __main__ - INFO - Host: localhost
+2025-11-26 23:51:59,155 - __main__ - INFO - User: root
+2025-11-26 23:51:59,155 - __main__ - INFO - ============================================================
+2025-11-26 23:51:59,250 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:51:59,270 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:51:59,273 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:52:22,855 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\globals.py', reloading
+2025-11-26 23:52:22,856 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sessions.py', reloading
+2025-11-26 23:52:22,963 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\security.py', reloading
+2025-11-26 23:52:23,386 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:52:23,819 - __main__ - INFO - ============================================================
+2025-11-26 23:52:23,819 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:52:23,819 - __main__ - INFO - ============================================================
+2025-11-26 23:52:23,820 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:52:23,820 - __main__ - INFO - Host: localhost
+2025-11-26 23:52:23,820 - __main__ - INFO - User: root
+2025-11-26 23:52:23,820 - __main__ - INFO - ============================================================
+2025-11-26 23:52:23,912 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:52:23,931 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:52:23,934 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:52:24,275 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\helpers.py', reloading
+2025-11-26 23:52:25,024 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:52:25,459 - __main__ - INFO - ============================================================
+2025-11-26 23:52:25,459 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:52:25,460 - __main__ - INFO - ============================================================
+2025-11-26 23:52:25,460 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:52:25,460 - __main__ - INFO - Host: localhost
+2025-11-26 23:52:25,460 - __main__ - INFO - User: root
+2025-11-26 23:52:25,460 - __main__ - INFO - ============================================================
+2025-11-26 23:52:25,553 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:52:25,572 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:52:25,576 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:54:27,278 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:54:27,279 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:54:27,280 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-26 23:54:27,844 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:56:21,993 - __main__ - INFO - ============================================================
+2025-11-26 23:56:21,994 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:56:21,994 - __main__ - INFO - ============================================================
+2025-11-26 23:56:21,994 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:56:21,994 - __main__ - INFO - Host: localhost
+2025-11-26 23:56:21,994 - __main__ - INFO - User: root
+2025-11-26 23:56:21,994 - __main__ - INFO - ============================================================
+2025-11-26 23:56:22,098 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:56:22,128 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-26 23:56:22,129 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 23:56:22,141 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 23:56:22,567 - __main__ - INFO - ============================================================
+2025-11-26 23:56:22,567 - __main__ - INFO - Starting Airport Management System
+2025-11-26 23:56:22,567 - __main__ - INFO - ============================================================
+2025-11-26 23:56:22,567 - __main__ - INFO - Database: airport_management_base
+2025-11-26 23:56:22,567 - __main__ - INFO - Host: localhost
+2025-11-26 23:56:22,567 - __main__ - INFO - User: root
+2025-11-26 23:56:22,568 - __main__ - INFO - ============================================================
+2025-11-26 23:56:22,659 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-26 23:56:22,682 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 23:56:22,685 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-26 23:56:46,921 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:56:46] "GET / HTTP/1.1" 200 -
+2025-11-26 23:56:50,606 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:56:50] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-26 23:56:53,737 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:56:53] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-26 23:56:55,439 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-26 23:56:55,441 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:56:55] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-26 23:56:55,480 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:56:55] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-26 23:56:57,392 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:56:57] "GET /search/flights HTTP/1.1" 200 -
+2025-11-26 23:57:03,606 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:57:03] "POST /search/flights HTTP/1.1" 200 -
+2025-11-26 23:57:05,469 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:57:05] "GET /checkout/4 HTTP/1.1" 200 -
+2025-11-26 23:57:16,391 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:57:16] "[32mPOST /checkout/4 HTTP/1.1[0m" 302 -
+2025-11-26 23:57:16,455 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:57:16] "GET /process-payment HTTP/1.1" 200 -
+2025-11-26 23:58:15,608 - __main__ - INFO -  Booking confirmed: ID 0, Flight 4, Seats 4
+2025-11-26 23:58:15,609 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:58:15] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-26 23:58:15,632 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:58:15] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-26 23:58:30,034 - __main__ - ERROR - Cancel booking error: unsupported operand type(s) for *: 'decimal.Decimal' and 'float'
+2025-11-26 23:58:30,036 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\alanp\Desktop\air_dbms\air_dbms\app.py", line 1302, in passenger_cancel_booking
+    refund_amount = calculate_refund(booking['departure_time'], datetime.now(), booking['price'])
+  File "C:\Users\alanp\Desktop\air_dbms\air_dbms\app.py", line 88, in calculate_refund
+    return ticket_price * 0.50   # 50% refund if cancelled less than 6h before
+           ~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for *: 'decimal.Decimal' and 'float'
+
+2025-11-26 23:58:30,037 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:58:30] "[32mPOST /cancel-booking/1 HTTP/1.1[0m" 302 -
+2025-11-26 23:58:30,068 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:58:30] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-26 23:58:38,245 - __main__ - ERROR - Cancel booking error: unsupported operand type(s) for *: 'decimal.Decimal' and 'float'
+2025-11-26 23:58:38,246 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\alanp\Desktop\air_dbms\air_dbms\app.py", line 1302, in passenger_cancel_booking
+    refund_amount = calculate_refund(booking['departure_time'], datetime.now(), booking['price'])
+  File "C:\Users\alanp\Desktop\air_dbms\air_dbms\app.py", line 88, in calculate_refund
+    return ticket_price * 0.50   # 50% refund if cancelled less than 6h before
+           ~~~~~~~~~~~~~^~~~~~
+TypeError: unsupported operand type(s) for *: 'decimal.Decimal' and 'float'
+
+2025-11-26 23:58:38,248 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:58:38] "[32mPOST /cancel-booking/1 HTTP/1.1[0m" 302 -
+2025-11-26 23:58:38,273 - werkzeug - INFO - 127.0.0.1 - - [26/Nov/2025 23:58:38] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:04:32,153 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\wrappers\\__init__.py', reloading
+2025-11-27 00:04:32,154 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\wrappers\\response.py', reloading
+2025-11-27 00:04:32,178 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\wrappers.py', reloading
+2025-11-27 00:04:32,185 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\wrappers\\request.py', reloading
+2025-11-27 00:04:32,197 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\sansio\\request.py', reloading
+2025-11-27 00:04:32,207 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\_internal.py', reloading
+2025-11-27 00:04:32,220 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\datastructures\\structures.py', reloading
+2025-11-27 00:04:32,244 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\datastructures\\mixins.py', reloading
+2025-11-27 00:04:32,718 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:04:33,137 - __main__ - INFO - ============================================================
+2025-11-27 00:04:33,137 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:04:33,137 - __main__ - INFO - ============================================================
+2025-11-27 00:04:33,137 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:04:33,137 - __main__ - INFO - Host: localhost
+2025-11-27 00:04:33,138 - __main__ - INFO - User: root
+2025-11-27 00:04:33,138 - __main__ - INFO - ============================================================
+2025-11-27 00:04:33,304 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:04:33,326 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:04:33,330 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:07:22,049 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:07:22,050 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:07:22,669 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:07:23,135 - __main__ - INFO - ============================================================
+2025-11-27 00:07:23,136 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:07:23,136 - __main__ - INFO - ============================================================
+2025-11-27 00:07:23,136 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:07:23,136 - __main__ - INFO - Host: localhost
+2025-11-27 00:07:23,136 - __main__ - INFO - User: root
+2025-11-27 00:07:23,137 - __main__ - INFO - ============================================================
+2025-11-27 00:07:23,294 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:07:23,316 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:07:23,320 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:08:45,471 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:08:45,472 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:08:46,527 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:08:47,100 - __main__ - INFO - ============================================================
+2025-11-27 00:08:47,100 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:08:47,100 - __main__ - INFO - ============================================================
+2025-11-27 00:08:47,101 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:08:47,101 - __main__ - INFO - Host: localhost
+2025-11-27 00:08:47,101 - __main__ - INFO - User: root
+2025-11-27 00:08:47,101 - __main__ - INFO - ============================================================
+2025-11-27 00:08:47,213 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:08:47,233 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:08:47,237 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:09:10,776 - __main__ - INFO - ============================================================
+2025-11-27 00:09:10,777 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:09:10,777 - __main__ - INFO - ============================================================
+2025-11-27 00:09:10,777 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:09:10,777 - __main__ - INFO - Host: localhost
+2025-11-27 00:09:10,777 - __main__ - INFO - User: root
+2025-11-27 00:09:10,777 - __main__ - INFO - ============================================================
+2025-11-27 00:09:10,871 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:09:10,906 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 00:09:10,906 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 00:09:10,919 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:09:11,340 - __main__ - INFO - ============================================================
+2025-11-27 00:09:11,340 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:09:11,341 - __main__ - INFO - ============================================================
+2025-11-27 00:09:11,341 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:09:11,341 - __main__ - INFO - Host: localhost
+2025-11-27 00:09:11,341 - __main__ - INFO - User: root
+2025-11-27 00:09:11,341 - __main__ - INFO - ============================================================
+2025-11-27 00:09:11,430 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:09:11,448 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:09:11,451 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:09:13,933 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:13] "GET / HTTP/1.1" 200 -
+2025-11-27 00:09:18,500 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:18] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 00:09:19,809 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 00:09:19,811 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:19] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 00:09:19,851 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:19] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:09:25,561 - __main__ - INFO - [SUCCESS] Booking 1 cancelled. Refund: 2600.0
+2025-11-27 00:09:25,561 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:25] "[32mPOST /cancel-booking/1 HTTP/1.1[0m" 302 -
+2025-11-27 00:09:25,590 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:25] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:09:28,944 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:28] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:09:34,219 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:34] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 00:09:46,467 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:46] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:09:48,715 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:48] "GET /checkout/2 HTTP/1.1" 200 -
+2025-11-27 00:09:52,343 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:52] "[32mPOST /checkout/2 HTTP/1.1[0m" 302 -
+2025-11-27 00:09:52,363 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:09:52] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 00:10:16,283 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:10:16] "POST /process-payment HTTP/1.1" 200 -
+2025-11-27 00:10:30,757 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:10:30] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 00:10:33,709 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:10:33] "GET /checkout/2 HTTP/1.1" 200 -
+2025-11-27 00:10:36,950 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:10:36] "[32mPOST /checkout/2 HTTP/1.1[0m" 302 -
+2025-11-27 00:10:36,964 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:10:36] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 00:12:53,358 - __main__ - INFO -  Booking confirmed: ID 0, Flight 2, Seats 1
+2025-11-27 00:12:53,360 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:12:53] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 00:12:53,384 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:12:53] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:13:09,850 - __main__ - INFO - [SUCCESS] Booking 2 cancelled. Refund: 1600.0
+2025-11-27 00:13:09,852 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:09] "[32mPOST /cancel-booking/2 HTTP/1.1[0m" 302 -
+2025-11-27 00:13:09,881 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:09] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:13:12,297 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:12] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:13:36,762 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 00:13:36,763 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:36] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 00:13:36,778 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:36] "GET / HTTP/1.1" 200 -
+2025-11-27 00:13:38,466 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:38] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:13:41,280 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:13:41] "GET /register/employee HTTP/1.1" 200 -
+2025-11-27 00:14:17,232 - __main__ - INFO -  Employee registered: gojo@gmail.com
+2025-11-27 00:14:17,233 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:17] "[32mPOST /register/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:14:17,246 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:17] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:14:20,669 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:14:20,670 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:20] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:14:20,748 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:20] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:14:38,729 - __main__ - ERROR - Unhandled exception: 405 Method Not Allowed: The method is not allowed for the requested URL.
+2025-11-27 00:14:38,751 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\ctx.py', reloading
+2025-11-27 00:14:38,777 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\werkzeug\\routing\\map.py', reloading
+2025-11-27 00:14:38,778 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 624, in match
+    raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.
+
+2025-11-27 00:14:38,779 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:38] "[32mPOST /manager/dashboard HTTP/1.1[0m" 302 -
+2025-11-27 00:14:38,790 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:38] "GET / HTTP/1.1" 200 -
+2025-11-27 00:14:39,077 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:14:39,542 - __main__ - INFO - ============================================================
+2025-11-27 00:14:39,542 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:14:39,542 - __main__ - INFO - ============================================================
+2025-11-27 00:14:39,543 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:14:39,543 - __main__ - INFO - Host: localhost
+2025-11-27 00:14:39,543 - __main__ - INFO - User: root
+2025-11-27 00:14:39,543 - __main__ - INFO - ============================================================
+2025-11-27 00:14:39,699 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:14:39,718 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:14:39,723 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:14:40,842 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:40] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:14:43,547 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:14:43,549 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:43] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:14:43,585 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:43] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:14:55,590 - __main__ - ERROR - Unhandled exception: 405 Method Not Allowed: The method is not allowed for the requested URL.
+2025-11-27 00:14:55,594 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 624, in match
+    raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.
+
+2025-11-27 00:14:55,595 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:55] "[32mPOST /manager/dashboard HTTP/1.1[0m" 302 -
+2025-11-27 00:14:55,613 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:55] "GET / HTTP/1.1" 200 -
+2025-11-27 00:14:57,616 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:14:57] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:15:01,276 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:15:01,277 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:01] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:15:01,301 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:01] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:15:20,303 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 00:15:20,304 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:20] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 00:15:20,319 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:20] "GET / HTTP/1.1" 200 -
+2025-11-27 00:15:22,651 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:22] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 00:15:24,870 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 00:15:24,871 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:24] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 00:15:24,911 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:24] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:15:28,280 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:28] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 00:15:38,234 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:38] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:15:40,945 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:40] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:15:44,930 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:44] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:15:53,650 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:53] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:15:56,380 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:15:56] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:16:14,163 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:14] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:16:17,358 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:17] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:16:20,374 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:20] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:16:22,328 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:22] "GET /checkout/4 HTTP/1.1" 200 -
+2025-11-27 00:16:25,082 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:25] "[32mPOST /checkout/4 HTTP/1.1[0m" 302 -
+2025-11-27 00:16:25,101 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:25] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 00:16:45,971 - __main__ - INFO -  Booking confirmed: ID 0, Flight 4, Seats 1
+2025-11-27 00:16:45,972 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:45] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 00:16:45,997 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:45] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:16:49,990 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 00:16:49,991 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:49] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 00:16:50,006 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:50] "GET / HTTP/1.1" 200 -
+2025-11-27 00:16:51,711 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:51] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:16:53,046 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:16:53,047 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:53] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:16:53,068 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:16:53] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:17:07,705 - __main__ - ERROR - Unhandled exception: 405 Method Not Allowed: The method is not allowed for the requested URL.
+2025-11-27 00:17:07,707 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 624, in match
+    raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.
+
+2025-11-27 00:17:07,708 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:07] "[32mPOST /manager/dashboard HTTP/1.1[0m" 302 -
+2025-11-27 00:17:07,722 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:07] "GET / HTTP/1.1" 200 -
+2025-11-27 00:17:09,703 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:09] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:17:11,854 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:17:11,855 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:11] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:17:11,876 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:11] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:17:35,285 - __main__ - ERROR - Unhandled exception: 405 Method Not Allowed: The method is not allowed for the requested URL.
+2025-11-27 00:17:35,286 - __main__ - ERROR - Traceback (most recent call last):
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\flask\ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+  File "C:\Users\alanp\AppData\Local\Programs\Python\Python313\Lib\site-packages\werkzeug\routing\map.py", line 624, in match
+    raise MethodNotAllowed(valid_methods=list(e.have_match_for)) from None
+werkzeug.exceptions.MethodNotAllowed: 405 Method Not Allowed: The method is not allowed for the requested URL.
+
+2025-11-27 00:17:35,288 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:35] "[32mPOST /manager/dashboard HTTP/1.1[0m" 302 -
+2025-11-27 00:17:35,302 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:17:35] "GET / HTTP/1.1" 200 -
+2025-11-27 00:22:30,057 - __main__ - INFO - ============================================================
+2025-11-27 00:22:30,058 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:22:30,058 - __main__ - INFO - ============================================================
+2025-11-27 00:22:30,058 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:22:30,058 - __main__ - INFO - Host: localhost
+2025-11-27 00:22:30,058 - __main__ - INFO - User: root
+2025-11-27 00:22:30,058 - __main__ - INFO - ============================================================
+2025-11-27 00:22:30,162 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:22:30,192 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 00:22:30,192 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 00:22:30,205 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:22:30,635 - __main__ - INFO - ============================================================
+2025-11-27 00:22:30,636 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:22:30,636 - __main__ - INFO - ============================================================
+2025-11-27 00:22:30,636 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:22:30,636 - __main__ - INFO - Host: localhost
+2025-11-27 00:22:30,637 - __main__ - INFO - User: root
+2025-11-27 00:22:30,637 - __main__ - INFO - ============================================================
+2025-11-27 00:22:30,737 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:22:30,760 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:22:30,763 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:22:36,313 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:22:36] "GET / HTTP/1.1" 200 -
+2025-11-27 00:22:44,351 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:22:44] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:22:48,964 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:22:48,966 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:22:48] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:22:49,034 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:22:49] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:23:01,757 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:23:01] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 00:24:51,218 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:24:51] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 00:24:58,702 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:24:58] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:25:00,908 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:25:00] "GET / HTTP/1.1" 200 -
+2025-11-27 00:25:10,026 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:25:10] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:25:11,188 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:25:11] "GET /register/employee HTTP/1.1" 200 -
+2025-11-27 00:25:45,734 - __main__ - ERROR - Employee registration error: 1062 (23000): Duplicate entry 'gojo@gmail.com' for key 'employee.email'
+2025-11-27 00:25:45,736 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:25:45] "[32mPOST /register/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:25:45,749 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:25:45] "GET /register/employee HTTP/1.1" 200 -
+2025-11-27 00:26:29,251 - __main__ - ERROR - Employee registration error: 1062 (23000): Duplicate entry 'gojo@gmail.com' for key 'employee.email'
+2025-11-27 00:26:29,252 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:26:29] "[32mPOST /register/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:26:29,266 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:26:29] "GET /register/employee HTTP/1.1" 200 -
+2025-11-27 00:40:23,109 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:40:23,110 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:40:23,110 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 00:40:23,673 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:40:24,165 - __main__ - INFO - ============================================================
+2025-11-27 00:40:24,165 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:40:24,165 - __main__ - INFO - ============================================================
+2025-11-27 00:40:24,165 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:40:24,165 - __main__ - INFO - Host: localhost
+2025-11-27 00:40:24,166 - __main__ - INFO - User: root
+2025-11-27 00:40:24,166 - __main__ - INFO - ============================================================
+2025-11-27 00:40:24,282 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:40:24,305 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:40:24,308 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:45:06,465 - __main__ - INFO - ============================================================
+2025-11-27 00:45:06,466 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:45:06,466 - __main__ - INFO - ============================================================
+2025-11-27 00:45:06,466 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:45:06,466 - __main__ - INFO - Host: localhost
+2025-11-27 00:45:06,466 - __main__ - INFO - User: root
+2025-11-27 00:45:06,467 - __main__ - INFO - ============================================================
+2025-11-27 00:45:06,565 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:45:06,595 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 00:45:06,595 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 00:45:06,610 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:45:07,028 - __main__ - INFO - ============================================================
+2025-11-27 00:45:07,028 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:45:07,028 - __main__ - INFO - ============================================================
+2025-11-27 00:45:07,029 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:45:07,029 - __main__ - INFO - Host: localhost
+2025-11-27 00:45:07,029 - __main__ - INFO - User: root
+2025-11-27 00:45:07,029 - __main__ - INFO - ============================================================
+2025-11-27 00:45:07,120 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:45:07,140 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:45:07,143 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:45:09,737 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:09] "GET / HTTP/1.1" 200 -
+2025-11-27 00:45:14,183 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:14] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 00:45:15,631 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 00:45:15,632 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:15] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 00:45:15,679 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:15] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:45:17,215 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:17] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 00:45:23,821 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:23] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:45:27,935 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:27] "GET /checkout/4 HTTP/1.1" 200 -
+2025-11-27 00:45:38,625 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:38] "[32mPOST /checkout/4 HTTP/1.1[0m" 302 -
+2025-11-27 00:45:38,646 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:38] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 00:45:52,897 - __main__ - INFO -  Booking confirmed: ID 4, Flight 4, Seats 6
+2025-11-27 00:45:52,898 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:52] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 00:45:52,925 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:45:52] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:46:02,143 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:02] "GET /airports HTTP/1.1" 200 -
+2025-11-27 00:46:05,785 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:05] "GET /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:46:20,545 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:20] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:46:24,162 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:24] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:46:28,355 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:28] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:46:30,773 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:30] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:46:33,939 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:33] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:46:36,953 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:46:36] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:48:45,054 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:48:45] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:48:47,967 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:48:47] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:48:49,883 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:48:49] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:48:52,323 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:48:52] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:48:59,595 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:48:59] "GET /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 00:49:04,205 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:04] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:49:06,879 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:06] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 00:49:19,787 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:19] "[32mGET /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 00:49:19,821 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:19] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 00:49:21,108 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:21] "GET /checkout/4 HTTP/1.1" 200 -
+2025-11-27 00:49:24,769 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 00:49:24,770 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:24] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 00:49:24,787 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:24] "GET / HTTP/1.1" 200 -
+2025-11-27 00:49:28,539 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:28] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 00:49:29,939 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 00:49:29,940 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:29] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 00:49:29,962 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:29] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:49:35,462 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:35] "GET /airports HTTP/1.1" 200 -
+2025-11-27 00:49:38,709 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:38] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:49:40,701 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:40] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 00:49:43,355 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:43] "GET / HTTP/1.1" 200 -
+2025-11-27 00:49:44,882 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:44] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:49:46,261 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:49:46,262 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:46] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:49:46,307 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:46] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:49:54,638 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:49:54] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 00:52:33,513 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 00:52:33,514 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:52:33] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 00:52:33,530 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:52:33] "GET / HTTP/1.1" 200 -
+2025-11-27 00:52:36,443 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:52:36] "GET /register/employee HTTP/1.1" 200 -
+2025-11-27 00:53:41,725 - __main__ - INFO -  Employee registered: aadi@gmail.com
+2025-11-27 00:53:41,726 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:53:41] "[32mPOST /register/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:53:41,738 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:53:41] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:53:59,556 - __main__ - INFO -  Employee logged in: aadi@gmail.com
+2025-11-27 00:53:59,557 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:53:59] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:53:59,578 - __main__ - ERROR - Employee dashboard error: 1052 (23000): Column 'airline_id' in where clause is ambiguous
+2025-11-27 00:53:59,622 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:53:59] "GET /employee/dashboard HTTP/1.1" 200 -
+2025-11-27 00:54:18,634 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:54:18] "GET /track-flight HTTP/1.1" 200 -
+2025-11-27 00:54:20,589 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:54:20] "GET / HTTP/1.1" 200 -
+2025-11-27 00:55:44,015 - __main__ - INFO - ============================================================
+2025-11-27 00:55:44,015 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:55:44,015 - __main__ - INFO - ============================================================
+2025-11-27 00:55:44,016 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:55:44,016 - __main__ - INFO - Host: localhost
+2025-11-27 00:55:44,016 - __main__ - INFO - User: root
+2025-11-27 00:55:44,016 - __main__ - INFO - ============================================================
+2025-11-27 00:55:44,112 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:55:44,142 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 00:55:44,142 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 00:55:44,158 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:55:44,597 - __main__ - INFO - ============================================================
+2025-11-27 00:55:44,598 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:55:44,598 - __main__ - INFO - ============================================================
+2025-11-27 00:55:44,598 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:55:44,598 - __main__ - INFO - Host: localhost
+2025-11-27 00:55:44,599 - __main__ - INFO - User: root
+2025-11-27 00:55:44,599 - __main__ - INFO - ============================================================
+2025-11-27 00:55:44,690 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:55:44,709 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:55:44,713 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:55:47,197 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:55:47] "GET / HTTP/1.1" 200 -
+2025-11-27 00:55:49,859 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:55:49] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 00:55:51,466 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 00:55:51,467 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:55:51] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 00:55:51,524 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:55:51] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 00:58:03,791 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\add_flights.py', reloading
+2025-11-27 00:58:04,518 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:58:05,224 - __main__ - INFO - ============================================================
+2025-11-27 00:58:05,225 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:58:05,225 - __main__ - INFO - ============================================================
+2025-11-27 00:58:05,225 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:58:05,226 - __main__ - INFO - Host: localhost
+2025-11-27 00:58:05,226 - __main__ - INFO - User: root
+2025-11-27 00:58:05,227 - __main__ - INFO - ============================================================
+2025-11-27 00:58:05,368 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:58:05,395 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:58:05,400 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:58:11,689 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\__init__.py', reloading
+2025-11-27 00:58:11,690 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\__init__.py', reloading
+2025-11-27 00:58:11,706 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\pooling.py', reloading
+2025-11-27 00:58:11,723 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\abstracts.py', reloading
+2025-11-27 00:58:11,793 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\types.py', reloading
+2025-11-27 00:58:12,503 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:58:12,922 - __main__ - INFO - ============================================================
+2025-11-27 00:58:12,922 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:58:12,922 - __main__ - INFO - ============================================================
+2025-11-27 00:58:12,923 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:58:12,923 - __main__ - INFO - Host: localhost
+2025-11-27 00:58:12,923 - __main__ - INFO - User: root
+2025-11-27 00:58:12,923 - __main__ - INFO - ============================================================
+2025-11-27 00:58:13,013 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:58:13,034 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:58:13,037 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:58:22,087 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\add_flights.py', reloading
+2025-11-27 00:58:22,087 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\add_flights.py', reloading
+2025-11-27 00:58:22,088 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\add_flights.py', reloading
+2025-11-27 00:58:23,140 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:58:23,597 - __main__ - INFO - ============================================================
+2025-11-27 00:58:23,598 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:58:23,598 - __main__ - INFO - ============================================================
+2025-11-27 00:58:23,598 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:58:23,598 - __main__ - INFO - Host: localhost
+2025-11-27 00:58:23,598 - __main__ - INFO - User: root
+2025-11-27 00:58:23,599 - __main__ - INFO - ============================================================
+2025-11-27 00:58:23,694 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:58:23,713 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:58:23,716 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:58:48,791 - __main__ - INFO - ============================================================
+2025-11-27 00:58:48,792 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:58:48,792 - __main__ - INFO - ============================================================
+2025-11-27 00:58:48,792 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:58:48,792 - __main__ - INFO - Host: localhost
+2025-11-27 00:58:48,793 - __main__ - INFO - User: root
+2025-11-27 00:58:48,793 - __main__ - INFO - ============================================================
+2025-11-27 00:58:48,885 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:58:48,915 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 00:58:48,915 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 00:58:48,930 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 00:58:49,346 - __main__ - INFO - ============================================================
+2025-11-27 00:58:49,346 - __main__ - INFO - Starting Airport Management System
+2025-11-27 00:58:49,347 - __main__ - INFO - ============================================================
+2025-11-27 00:58:49,347 - __main__ - INFO - Database: airport_management_base
+2025-11-27 00:58:49,347 - __main__ - INFO - Host: localhost
+2025-11-27 00:58:49,347 - __main__ - INFO - User: root
+2025-11-27 00:58:49,347 - __main__ - INFO - ============================================================
+2025-11-27 00:58:49,440 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 00:58:49,462 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 00:58:49,465 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 00:58:52,339 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:58:52] "GET / HTTP/1.1" 200 -
+2025-11-27 00:58:55,604 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:58:55] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 00:58:57,295 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 00:58:57,296 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:58:57] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 00:58:57,389 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:58:57] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 00:59:00,604 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:00] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:12,040 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:12] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:16,168 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:16] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:24,303 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:24] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:27,815 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:27] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:30,631 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:30] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:34,481 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:34] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 00:59:39,499 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 00:59:39] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:00:33,212 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:33] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:00:39,574 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:39] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:00:42,770 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:42] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:00:49,073 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:49] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:00:52,552 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:52] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:00:56,367 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 01:00:56,369 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:56] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 01:00:56,381 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:56] "GET / HTTP/1.1" 200 -
+2025-11-27 01:00:58,393 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:58] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:00:59,670 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 01:00:59,671 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:59] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:00:59,736 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:00:59] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 01:01:00,976 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:00] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:01:31,598 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:31] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:01:34,802 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:34] "GET / HTTP/1.1" 200 -
+2025-11-27 01:01:36,315 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:36] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 01:01:37,538 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 01:01:37,540 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:37] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 01:01:37,582 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:37] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:01:38,635 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:01:38] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 01:03:33,755 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-11-27 01:03:33,766 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\app.py', reloading
+2025-11-27 01:03:33,833 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-11-27 01:03:33,861 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-11-27 01:03:33,887 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-11-27 01:03:33,895 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\__init__.py', reloading
+2025-11-27 01:03:33,899 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\environment.py', reloading
+2025-11-27 01:03:34,161 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 01:03:34,755 - __main__ - INFO - ============================================================
+2025-11-27 01:03:34,755 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:03:34,755 - __main__ - INFO - ============================================================
+2025-11-27 01:03:34,755 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:03:34,756 - __main__ - INFO - Host: localhost
+2025-11-27 01:03:34,756 - __main__ - INFO - User: root
+2025-11-27 01:03:34,756 - __main__ - INFO - ============================================================
+2025-11-27 01:03:34,871 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:03:34,897 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 01:03:34,900 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 01:06:52,532 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 01:06:52,533 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 01:06:53,376 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 01:06:53,841 - __main__ - INFO - ============================================================
+2025-11-27 01:06:53,841 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:06:53,842 - __main__ - INFO - ============================================================
+2025-11-27 01:06:53,842 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:06:53,842 - __main__ - INFO - Host: localhost
+2025-11-27 01:06:53,842 - __main__ - INFO - User: root
+2025-11-27 01:06:53,842 - __main__ - INFO - ============================================================
+2025-11-27 01:06:53,939 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:06:53,959 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 01:06:53,962 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 01:08:11,938 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 01:08:11,939 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\air_dbms\\air_dbms\\app.py', reloading
+2025-11-27 01:08:12,149 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 01:08:12,617 - __main__ - INFO - ============================================================
+2025-11-27 01:08:12,617 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:08:12,617 - __main__ - INFO - ============================================================
+2025-11-27 01:08:12,617 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:08:12,618 - __main__ - INFO - Host: localhost
+2025-11-27 01:08:12,618 - __main__ - INFO - User: root
+2025-11-27 01:08:12,618 - __main__ - INFO - ============================================================
+2025-11-27 01:08:12,717 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:08:12,737 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 01:08:12,740 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 01:11:26,358 - __main__ - INFO - ============================================================
+2025-11-27 01:11:26,358 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:11:26,359 - __main__ - INFO - ============================================================
+2025-11-27 01:11:26,359 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:11:26,359 - __main__ - INFO - Host: localhost
+2025-11-27 01:11:26,359 - __main__ - INFO - User: root
+2025-11-27 01:11:26,359 - __main__ - INFO - ============================================================
+2025-11-27 01:11:26,462 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:11:26,491 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 01:11:26,491 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 01:11:26,507 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 01:11:26,975 - __main__ - INFO - ============================================================
+2025-11-27 01:11:26,976 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:11:26,976 - __main__ - INFO - ============================================================
+2025-11-27 01:11:26,976 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:11:26,976 - __main__ - INFO - Host: localhost
+2025-11-27 01:11:26,977 - __main__ - INFO - User: root
+2025-11-27 01:11:26,977 - __main__ - INFO - ============================================================
+2025-11-27 01:11:27,066 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:11:27,085 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 01:11:27,088 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 01:11:29,392 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:29] "GET / HTTP/1.1" 200 -
+2025-11-27 01:11:36,705 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:36] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 01:11:37,984 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 01:11:37,985 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:37] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 01:11:38,052 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:38] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:11:39,249 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:39] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 01:11:52,455 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:52] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:11:57,478 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:11:57] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:12:03,535 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:03] "GET /checkout/18 HTTP/1.1" 200 -
+2025-11-27 01:12:12,848 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:12] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:12:23,647 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:23] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:12:30,581 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:30] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 01:12:32,380 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:32] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 01:12:32,893 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:32] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 01:12:33,113 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:33] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 01:12:33,486 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:33] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 01:12:33,833 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:33] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 01:12:52,178 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:52] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 01:12:59,606 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:12:59] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 01:13:01,246 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:01] "GET /checkout/18 HTTP/1.1" 200 -
+2025-11-27 01:13:04,781 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:04] "[32mPOST /checkout/18 HTTP/1.1[0m" 302 -
+2025-11-27 01:13:04,802 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:04] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 01:13:15,172 - __main__ - INFO -  Booking confirmed: ID 5, Flight 18, Seats 1
+2025-11-27 01:13:15,173 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:15] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 01:13:15,216 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:15] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:13:18,547 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:18] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:13:38,821 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:38] "GET /track/flights?q=6E706 HTTP/1.1" 200 -
+2025-11-27 01:13:43,256 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:43] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:13:51,255 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:51] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:13:54,726 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:13:54] "GET /track/flights?q=6E-706 HTTP/1.1" 200 -
+2025-11-27 01:14:05,603 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:05] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:14:16,641 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:16] "[32mGET /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 01:14:16,682 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:16] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 01:14:18,616 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:18] "GET /checkout/18 HTTP/1.1" 200 -
+2025-11-27 01:14:22,930 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 01:14:22,931 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:22] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 01:14:22,944 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:22] "GET / HTTP/1.1" 200 -
+2025-11-27 01:14:24,851 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:24] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:14:26,354 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 01:14:26,355 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:26] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:14:26,410 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:26] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 01:14:27,868 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:27] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:14:32,590 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:32] "GET /track/flights?q=6E-706 HTTP/1.1" 200 -
+2025-11-27 01:14:44,726 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:44] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:14:56,442 - __main__ - INFO -  Employee logged in: aadi@gmail.com
+2025-11-27 01:14:56,443 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:56] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:14:56,491 - __main__ - ERROR - Employee dashboard error: 1052 (23000): Column 'airline_id' in where clause is ambiguous
+2025-11-27 01:14:56,498 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:14:56] "GET /employee/dashboard HTTP/1.1" 200 -
+2025-11-27 01:15:00,432 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:00] "GET /track-flight HTTP/1.1" 200 -
+2025-11-27 01:15:05,709 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:05] "POST /track-flight HTTP/1.1" 200 -
+2025-11-27 01:15:31,756 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:31] "GET / HTTP/1.1" 200 -
+2025-11-27 01:15:40,217 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:40] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 01:15:41,950 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 01:15:41,951 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:41] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 01:15:41,993 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:41] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:15:43,137 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:43] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:15:47,736 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:47] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:15:54,370 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:15:54] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:16:00,440 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:00] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:16:16,624 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:16] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 01:16:19,268 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:19] "GET / HTTP/1.1" 200 -
+2025-11-27 01:16:20,913 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:20] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:16:25,075 - __main__ - INFO -  Employee logged in: aadi@gmail.com
+2025-11-27 01:16:25,076 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:25] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:16:25,121 - __main__ - ERROR - Employee dashboard error: 1052 (23000): Column 'airline_id' in where clause is ambiguous
+2025-11-27 01:16:25,122 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:25] "GET /employee/dashboard HTTP/1.1" 200 -
+2025-11-27 01:16:27,412 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:27] "GET /track-flight HTTP/1.1" 200 -
+2025-11-27 01:16:30,048 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:16:30] "POST /track-flight HTTP/1.1" 200 -
+2025-11-27 01:17:45,015 - __main__ - INFO -  User logged out: aadi
+2025-11-27 01:17:45,016 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:17:45] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 01:17:45,028 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:17:45] "GET / HTTP/1.1" 200 -
+2025-11-27 01:17:46,581 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:17:46] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:17:48,002 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 01:17:48,004 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:17:48] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:17:48,051 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:17:48] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 01:17:53,403 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:17:53] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:18:05,691 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:05] "GET /track/flights?q=SG303%09 HTTP/1.1" 200 -
+2025-11-27 01:18:40,774 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:40] "GET / HTTP/1.1" 200 -
+2025-11-27 01:18:42,673 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:42] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:18:47,966 - __main__ - INFO -  Employee logged in: aadi@gmail.com
+2025-11-27 01:18:47,967 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:47] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:18:48,007 - __main__ - ERROR - Employee dashboard error: 1052 (23000): Column 'airline_id' in where clause is ambiguous
+2025-11-27 01:18:48,008 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:48] "GET /employee/dashboard HTTP/1.1" 200 -
+2025-11-27 01:18:50,125 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:50] "GET /track-flight HTTP/1.1" 200 -
+2025-11-27 01:18:52,854 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:52] "GET / HTTP/1.1" 200 -
+2025-11-27 01:18:54,507 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:54] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:18:55,844 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 01:18:55,846 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:55] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:18:55,893 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:55] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 01:18:57,841 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:57] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:18:59,828 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 01:18:59,829 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:59] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 01:18:59,841 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:18:59] "GET / HTTP/1.1" 200 -
+2025-11-27 01:20:48,669 - __main__ - INFO - ============================================================
+2025-11-27 01:20:48,669 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:20:48,670 - __main__ - INFO - ============================================================
+2025-11-27 01:20:48,670 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:20:48,670 - __main__ - INFO - Host: localhost
+2025-11-27 01:20:48,670 - __main__ - INFO - User: root
+2025-11-27 01:20:48,670 - __main__ - INFO - ============================================================
+2025-11-27 01:20:48,781 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:20:48,812 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 01:20:48,812 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 01:20:48,827 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 01:20:49,247 - __main__ - INFO - ============================================================
+2025-11-27 01:20:49,247 - __main__ - INFO - Starting Airport Management System
+2025-11-27 01:20:49,247 - __main__ - INFO - ============================================================
+2025-11-27 01:20:49,248 - __main__ - INFO - Database: airport_management_base
+2025-11-27 01:20:49,248 - __main__ - INFO - Host: localhost
+2025-11-27 01:20:49,248 - __main__ - INFO - User: root
+2025-11-27 01:20:49,248 - __main__ - INFO - ============================================================
+2025-11-27 01:20:49,336 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 01:20:49,355 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 01:20:49,358 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 01:20:53,578 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:20:53] "GET / HTTP/1.1" 200 -
+2025-11-27 01:20:55,558 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:20:55] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:20:56,918 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 01:20:56,920 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:20:56] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 01:20:56,979 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:20:56] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 01:20:58,244 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:20:58] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:21:11,886 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:11] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 01:21:16,197 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:16] "GET / HTTP/1.1" 200 -
+2025-11-27 01:21:17,664 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:17] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 01:21:19,045 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 01:21:19,046 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:19] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 01:21:19,104 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:19] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:21:20,752 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:20] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 01:21:28,776 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:28] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 01:21:32,268 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:32] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 01:21:34,810 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 01:21:34] "GET / HTTP/1.1" 200 -
+2025-11-27 07:28:32,061 - __main__ - INFO - ============================================================
+2025-11-27 07:28:32,063 - __main__ - INFO - Starting Airport Management System
+2025-11-27 07:28:32,063 - __main__ - INFO - ============================================================
+2025-11-27 07:28:32,063 - __main__ - INFO - Database: airport_management_base
+2025-11-27 07:28:32,063 - __main__ - INFO - Host: localhost
+2025-11-27 07:28:32,063 - __main__ - INFO - User: root
+2025-11-27 07:28:32,064 - __main__ - INFO - ============================================================
+2025-11-27 07:28:32,165 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 07:28:32,199 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-27 07:28:32,199 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 07:28:32,213 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 07:28:32,657 - __main__ - INFO - ============================================================
+2025-11-27 07:28:32,658 - __main__ - INFO - Starting Airport Management System
+2025-11-27 07:28:32,658 - __main__ - INFO - ============================================================
+2025-11-27 07:28:32,658 - __main__ - INFO - Database: airport_management_base
+2025-11-27 07:28:32,658 - __main__ - INFO - Host: localhost
+2025-11-27 07:28:32,658 - __main__ - INFO - User: root
+2025-11-27 07:28:32,658 - __main__ - INFO - ============================================================
+2025-11-27 07:28:32,748 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 07:28:32,769 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 07:28:32,772 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 07:28:36,378 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 07:28:36] "GET / HTTP/1.1" 200 -
+2025-11-27 07:28:37,046 - __main__ - WARNING - 404 Error: http://127.0.0.1:5000/favicon.ico
+2025-11-27 07:28:37,047 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 07:28:37] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-27 08:29:29,387 - __main__ - INFO - ============================================================
+2025-11-27 08:29:29,389 - __main__ - INFO - Starting Airport Management System
+2025-11-27 08:29:29,389 - __main__ - INFO - ============================================================
+2025-11-27 08:29:29,389 - __main__ - INFO - Database: airport_management_base
+2025-11-27 08:29:29,389 - __main__ - INFO - Host: localhost
+2025-11-27 08:29:29,390 - __main__ - INFO - User: root
+2025-11-27 08:29:29,390 - __main__ - INFO - ============================================================
+2025-11-27 08:29:29,624 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 08:29:29,800 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.189.107.44:5000
+2025-11-27 08:29:29,801 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 08:29:29,835 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 08:29:30,934 - __main__ - INFO - ============================================================
+2025-11-27 08:29:30,934 - __main__ - INFO - Starting Airport Management System
+2025-11-27 08:29:30,935 - __main__ - INFO - ============================================================
+2025-11-27 08:29:30,935 - __main__ - INFO - Database: airport_management_base
+2025-11-27 08:29:30,936 - __main__ - INFO - Host: localhost
+2025-11-27 08:29:30,936 - __main__ - INFO - User: root
+2025-11-27 08:29:30,937 - __main__ - INFO - ============================================================
+2025-11-27 08:29:31,185 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 08:29:31,239 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 08:29:31,256 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 08:29:35,538 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:29:35] "GET / HTTP/1.1" 200 -
+2025-11-27 08:29:36,724 - __main__ - WARNING - 404 Error: http://127.0.0.1:5000/favicon.ico
+2025-11-27 08:29:36,738 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:29:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-27 08:29:56,923 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:29:56] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 08:29:59,466 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 08:29:59,475 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:29:59] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 08:29:59,746 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:29:59] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 08:30:31,941 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:30:31] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 08:30:42,728 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:30:42] "GET /track/flights?q=UK404 HTTP/1.1" 200 -
+2025-11-27 08:31:02,758 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:02] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 08:31:05,085 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:05] "GET /airports HTTP/1.1" 200 -
+2025-11-27 08:31:09,473 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:09] "GET /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 08:31:23,868 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:23] "GET /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 08:31:36,756 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:36] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 08:31:53,504 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:53] "GET /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 08:31:56,738 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:56] "POST /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 08:31:59,049 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:31:59] "GET /search/flights?city=Bangalore HTTP/1.1" 200 -
+2025-11-27 08:32:28,186 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:32:28] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 08:32:39,590 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:32:39] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 08:32:46,960 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:32:46] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 08:32:52,192 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:32:52] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 08:32:59,387 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:32:59] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 08:33:09,206 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:33:09] "[32mPOST /checkout/26 HTTP/1.1[0m" 302 -
+2025-11-27 08:33:09,332 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:33:09] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 08:33:24,085 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 08:33:24] "POST /process-payment HTTP/1.1" 200 -
+2025-11-27 10:40:09,282 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\ok\\air_dbms1\\air_dbms\\add_flights.py', reloading
+2025-11-27 10:40:09,905 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 10:40:12,534 - __main__ - INFO - ============================================================
+2025-11-27 10:40:12,535 - __main__ - INFO - Starting Airport Management System
+2025-11-27 10:40:12,535 - __main__ - INFO - ============================================================
+2025-11-27 10:40:12,536 - __main__ - INFO - Database: airport_management_base
+2025-11-27 10:40:12,536 - __main__ - INFO - Host: localhost
+2025-11-27 10:40:12,536 - __main__ - INFO - User: root
+2025-11-27 10:40:12,537 - __main__ - INFO - ============================================================
+2025-11-27 10:40:12,836 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 10:40:12,973 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:40:12,980 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 10:42:23,761 - __main__ - INFO - ============================================================
+2025-11-27 10:42:23,762 - __main__ - INFO - Starting Airport Management System
+2025-11-27 10:42:23,762 - __main__ - INFO - ============================================================
+2025-11-27 10:42:23,762 - __main__ - INFO - Database: airport_management_base
+2025-11-27 10:42:23,763 - __main__ - INFO - Host: localhost
+2025-11-27 10:42:23,763 - __main__ - INFO - User: root
+2025-11-27 10:42:23,763 - __main__ - INFO - ============================================================
+2025-11-27 10:42:24,301 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 10:42:24,397 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.1.1.236:5000
+2025-11-27 10:42:24,398 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 10:42:24,433 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 10:42:25,458 - __main__ - INFO - ============================================================
+2025-11-27 10:42:25,459 - __main__ - INFO - Starting Airport Management System
+2025-11-27 10:42:25,460 - __main__ - INFO - ============================================================
+2025-11-27 10:42:25,460 - __main__ - INFO - Database: airport_management_base
+2025-11-27 10:42:25,460 - __main__ - INFO - Host: localhost
+2025-11-27 10:42:25,461 - __main__ - INFO - User: root
+2025-11-27 10:42:25,461 - __main__ - INFO - ============================================================
+2025-11-27 10:42:25,686 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 10:42:25,744 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:42:25,753 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 10:42:29,167 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:29] "GET / HTTP/1.1" 200 -
+2025-11-27 10:42:35,215 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:35] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 10:42:43,261 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 10:42:43,264 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:43] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 10:42:43,427 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:42:43] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 10:52:53,981 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:52:53] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 10:53:22,008 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 10:53:22,015 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:53:22] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 10:53:22,052 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:53:22] "GET / HTTP/1.1" 200 -
+2025-11-27 10:53:44,475 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\abstracts.py', reloading
+2025-11-27 10:53:44,701 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\mysql\\connector\\types.py', reloading
+2025-11-27 10:53:45,450 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 10:53:46,822 - __main__ - INFO - ============================================================
+2025-11-27 10:53:46,823 - __main__ - INFO - Starting Airport Management System
+2025-11-27 10:53:46,824 - __main__ - INFO - ============================================================
+2025-11-27 10:53:46,825 - __main__ - INFO - Database: airport_management_base
+2025-11-27 10:53:46,826 - __main__ - INFO - Host: localhost
+2025-11-27 10:53:46,826 - __main__ - INFO - User: root
+2025-11-27 10:53:46,828 - __main__ - INFO - ============================================================
+2025-11-27 10:53:47,192 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 10:53:47,242 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:53:47,248 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 10:54:17,234 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:54:17] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 10:54:20,308 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 10:54:20,311 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:54:20] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 10:54:20,544 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:54:20] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 10:54:24,412 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:54:24] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 10:58:37,290 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:58:37] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 10:58:58,362 - __main__ - INFO - ============================================================
+2025-11-27 10:58:58,363 - __main__ - INFO - Starting Airport Management System
+2025-11-27 10:58:58,363 - __main__ - INFO - ============================================================
+2025-11-27 10:58:58,364 - __main__ - INFO - Database: airport_management_base
+2025-11-27 10:58:58,364 - __main__ - INFO - Host: localhost
+2025-11-27 10:58:58,365 - __main__ - INFO - User: root
+2025-11-27 10:58:58,365 - __main__ - INFO - ============================================================
+2025-11-27 10:58:58,739 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 10:58:58,826 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.1.1.236:5000
+2025-11-27 10:58:58,826 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 10:58:58,858 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 10:58:59,886 - __main__ - INFO - ============================================================
+2025-11-27 10:58:59,886 - __main__ - INFO - Starting Airport Management System
+2025-11-27 10:58:59,887 - __main__ - INFO - ============================================================
+2025-11-27 10:58:59,887 - __main__ - INFO - Database: airport_management_base
+2025-11-27 10:58:59,888 - __main__ - INFO - Host: localhost
+2025-11-27 10:58:59,888 - __main__ - INFO - User: root
+2025-11-27 10:58:59,888 - __main__ - INFO - ============================================================
+2025-11-27 10:59:00,132 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 10:59:00,183 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 10:59:00,189 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 10:59:06,536 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:06] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 10:59:21,883 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 10:59:21,886 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 10:59:21,939 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:21] "GET / HTTP/1.1" 200 -
+2025-11-27 10:59:24,266 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:24] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 10:59:26,769 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 10:59:26,772 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:26] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 10:59:26,906 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:26] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 10:59:33,055 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 10:59:33] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 11:00:45,620 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 11:00:45,623 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:00:45] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 11:00:45,672 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:00:45] "GET / HTTP/1.1" 200 -
+2025-11-27 11:01:51,899 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:01:51] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 11:01:53,895 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 11:01:53,896 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:01:53] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 11:01:54,031 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:01:54] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 11:02:15,355 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:02:15] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 11:03:09,938 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:09] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 11:03:13,006 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 11:03:13,011 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:13] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 11:03:13,054 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:13] "GET / HTTP/1.1" 200 -
+2025-11-27 11:03:14,432 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:14] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 11:03:16,237 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 11:03:16,239 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:16] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 11:03:16,373 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:16] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 11:03:46,972 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 11:03:46,975 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:46] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 11:03:47,021 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:47] "GET / HTTP/1.1" 200 -
+2025-11-27 11:03:48,948 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:03:48] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 11:43:17,754 - __main__ - INFO - ============================================================
+2025-11-27 11:43:17,758 - __main__ - INFO - Starting Airport Management System
+2025-11-27 11:43:17,762 - __main__ - INFO - ============================================================
+2025-11-27 11:43:17,766 - __main__ - INFO - Database: airport_management_base
+2025-11-27 11:43:17,779 - __main__ - INFO - Host: localhost
+2025-11-27 11:43:17,785 - __main__ - INFO - User: root
+2025-11-27 11:43:17,787 - __main__ - INFO - ============================================================
+2025-11-27 11:43:19,079 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 11:43:19,480 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.157.40.44:5000
+2025-11-27 11:43:19,484 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 11:43:19,759 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 11:43:25,665 - __main__ - INFO - ============================================================
+2025-11-27 11:43:25,670 - __main__ - INFO - Starting Airport Management System
+2025-11-27 11:43:25,674 - __main__ - INFO - ============================================================
+2025-11-27 11:43:25,676 - __main__ - INFO - Database: airport_management_base
+2025-11-27 11:43:25,686 - __main__ - INFO - Host: localhost
+2025-11-27 11:43:25,694 - __main__ - INFO - User: root
+2025-11-27 11:43:25,730 - __main__ - INFO - ============================================================
+2025-11-27 11:43:26,971 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 11:43:27,266 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 11:43:27,410 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 11:43:36,078 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:43:36] "GET / HTTP/1.1" 200 -
+2025-11-27 11:44:10,787 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:44:10] "GET /register/employee HTTP/1.1" 200 -
+2025-11-27 11:58:30,437 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:58:30] "GET / HTTP/1.1" 200 -
+2025-11-27 11:58:32,030 - __main__ - WARNING - 404 Error: http://127.0.0.1:5000/favicon.ico
+2025-11-27 11:58:32,032 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:58:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-27 11:58:38,106 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:58:38] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 11:58:41,364 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 11:58:41,368 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:58:41] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 11:58:41,507 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:58:41] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 11:58:57,563 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:58:57] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 11:59:12,869 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:12] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 11:59:17,653 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:17] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 11:59:22,143 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:22] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 11:59:46,117 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:46] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 11:59:49,607 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:49] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 11:59:56,246 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:56] "[32mPOST /checkout/26 HTTP/1.1[0m" 302 -
+2025-11-27 11:59:56,286 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 11:59:56] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 12:00:30,422 - __main__ - INFO -  Booking confirmed: ID 6, Flight 26, Seats 1
+2025-11-27 12:00:30,425 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:00:30] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 12:00:30,550 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:00:30] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 12:04:10,314 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 12:04:10,317 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:10] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 12:04:10,347 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:10] "GET / HTTP/1.1" 200 -
+2025-11-27 12:04:12,147 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:12] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 12:04:14,256 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 12:04:14,259 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:14] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 12:04:14,376 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:14] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 12:04:17,370 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:17] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 12:04:33,732 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 12:04:33,735 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:33] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 12:04:33,772 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:33] "GET / HTTP/1.1" 200 -
+2025-11-27 12:04:38,985 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:38] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 12:04:45,441 - __main__ - INFO -  Employee logged in: aadi@gmail.com
+2025-11-27 12:04:45,444 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:45] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 12:04:45,530 - __main__ - ERROR - Employee dashboard error: 1052 (23000): Column 'airline_id' in where clause is ambiguous
+2025-11-27 12:04:45,544 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:45] "GET /employee/dashboard HTTP/1.1" 200 -
+2025-11-27 12:04:56,861 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:04:56] "GET /track-flight HTTP/1.1" 200 -
+2025-11-27 12:05:02,317 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:05:02] "POST /track-flight HTTP/1.1" 200 -
+2025-11-27 12:05:22,427 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:05:22] "POST /track-flight HTTP/1.1" 200 -
+2025-11-27 12:06:20,780 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\__init__.py', reloading
+2025-11-27 12:06:20,802 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\app.py', reloading
+2025-11-27 12:06:20,910 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\app.py', reloading
+2025-11-27 12:06:20,945 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\scaffold.py', reloading
+2025-11-27 12:06:21,010 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\templating.py', reloading
+2025-11-27 12:06:21,484 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 12:06:23,450 - __main__ - INFO - ============================================================
+2025-11-27 12:06:23,451 - __main__ - INFO - Starting Airport Management System
+2025-11-27 12:06:23,451 - __main__ - INFO - ============================================================
+2025-11-27 12:06:23,452 - __main__ - INFO - Database: airport_management_base
+2025-11-27 12:06:23,452 - __main__ - INFO - Host: localhost
+2025-11-27 12:06:23,453 - __main__ - INFO - User: root
+2025-11-27 12:06:23,454 - __main__ - INFO - ============================================================
+2025-11-27 12:06:23,699 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 12:06:23,755 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:06:23,760 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 12:06:24,132 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\concurrent\\__init__.py', reloading
+2025-11-27 12:06:24,164 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\idlelib\\__init__.py', reloading
+2025-11-27 12:06:24,204 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\test\\__init__.py', reloading
+2025-11-27 12:06:24,247 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\turtledemo\\__init__.py', reloading
+2025-11-27 12:06:24,283 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\wsgiref\\__init__.py', reloading
+2025-11-27 12:06:24,288 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\xmlrpc\\__init__.py', reloading
+2025-11-27 12:06:24,334 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\__phello__\\__init__.py', reloading
+2025-11-27 12:06:24,386 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\__init__.py', reloading
+2025-11-27 12:06:24,722 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\vegalite\\__init__.py', reloading
+2025-11-27 12:06:24,779 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\altair\\vegalite\\v5\\__init__.py', reloading
+2025-11-27 12:06:25,031 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 12:06:26,169 - __main__ - INFO - ============================================================
+2025-11-27 12:06:26,170 - __main__ - INFO - Starting Airport Management System
+2025-11-27 12:06:26,170 - __main__ - INFO - ============================================================
+2025-11-27 12:06:26,171 - __main__ - INFO - Database: airport_management_base
+2025-11-27 12:06:26,171 - __main__ - INFO - Host: localhost
+2025-11-27 12:06:26,172 - __main__ - INFO - User: root
+2025-11-27 12:06:26,173 - __main__ - INFO - ============================================================
+2025-11-27 12:06:26,356 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 12:06:26,394 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:06:26,400 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 12:06:26,502 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\blinker\\__init__.py', reloading
+2025-11-27 12:06:26,533 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\blinker\\base.py', reloading
+2025-11-27 12:06:26,559 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\certifi\\__init__.py', reloading
+2025-11-27 12:06:26,588 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\certifi\\core.py', reloading
+2025-11-27 12:06:26,620 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\__init__.py', reloading
+2025-11-27 12:06:26,655 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\api.py', reloading
+2025-11-27 12:06:26,690 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\legacy.py', reloading
+2025-11-27 12:06:26,719 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\models.py', reloading
+2025-11-27 12:06:26,777 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\utils.py', reloading
+2025-11-27 12:06:26,817 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\charset_normalizer\\version.py', reloading
+2025-11-27 12:06:26,850 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\__init__.py', reloading
+2025-11-27 12:06:26,909 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\core.py', reloading
+2025-11-27 12:06:26,983 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\decorators.py', reloading
+2025-11-27 12:06:27,016 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\exceptions.py', reloading
+2025-11-27 12:06:27,048 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\formatting.py', reloading
+2025-11-27 12:06:27,080 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\globals.py', reloading
+2025-11-27 12:06:27,119 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\termui.py', reloading
+2025-11-27 12:06:27,162 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\types.py', reloading
+2025-11-27 12:06:27,203 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\click\\utils.py', reloading
+2025-11-27 12:06:27,292 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\blueprints.py', reloading
+2025-11-27 12:06:27,323 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\sansio\\blueprints.py', reloading
+2025-11-27 12:06:27,361 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\cli.py', reloading
+2025-11-27 12:06:27,416 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\ctx.py', reloading
+2025-11-27 12:06:27,450 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\flask\\debughelpers.py', reloading
+2025-11-27 12:06:27,613 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 12:06:28,600 - __main__ - INFO - ============================================================
+2025-11-27 12:06:28,601 - __main__ - INFO - Starting Airport Management System
+2025-11-27 12:06:28,601 - __main__ - INFO - ============================================================
+2025-11-27 12:06:28,602 - __main__ - INFO - Database: airport_management_base
+2025-11-27 12:06:28,602 - __main__ - INFO - Host: localhost
+2025-11-27 12:06:28,602 - __main__ - INFO - User: root
+2025-11-27 12:06:28,603 - __main__ - INFO - ============================================================
+2025-11-27 12:06:28,831 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 12:06:28,871 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:06:28,877 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 12:06:28,932 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gitdb\\db\\ref.py', reloading
+2025-11-27 12:06:28,960 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\cmd.py', reloading
+2025-11-27 12:06:28,992 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\repo\\__init__.py', reloading
+2025-11-27 12:06:29,025 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\repo\\base.py', reloading
+2025-11-27 12:06:29,066 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\remote.py', reloading
+2025-11-27 12:06:29,109 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\util.py', reloading
+2025-11-27 12:06:29,158 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\index\\__init__.py', reloading
+2025-11-27 12:06:29,214 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\index\\typ.py', reloading
+2025-11-27 12:06:29,259 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\git\\index\\base.py', reloading
+2025-11-27 12:06:29,301 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gitdb\\__init__.py', reloading
+2025-11-27 12:06:29,327 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\__init__.py', reloading
+2025-11-27 12:06:29,361 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\core.py', reloading
+2025-11-27 12:06:29,398 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\intranges.py', reloading
+2025-11-27 12:06:29,423 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\idna\\package_data.py', reloading
+2025-11-27 12:06:29,458 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\__init__.py', reloading
+2025-11-27 12:06:29,499 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\encoding.py', reloading
+2025-11-27 12:06:29,531 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\exc.py', reloading
+2025-11-27 12:06:29,567 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\serializer.py', reloading
+2025-11-27 12:06:29,608 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\signer.py', reloading
+2025-11-27 12:06:29,643 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\timed.py', reloading
+2025-11-27 12:06:29,676 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\itsdangerous\\url_safe.py', reloading
+2025-11-27 12:06:29,719 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\bccache.py', reloading
+2025-11-27 12:06:29,773 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\exceptions.py', reloading
+2025-11-27 12:06:29,818 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jinja2\\loaders.py', reloading
+2025-11-27 12:06:29,877 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\jsonschema_specifications\\__init__.py', reloading
+2025-11-27 12:06:29,920 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\narwhals\\__init__.py', reloading
+2025-11-27 12:06:30,193 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 12:06:31,272 - __main__ - INFO - ============================================================
+2025-11-27 12:06:31,273 - __main__ - INFO - Starting Airport Management System
+2025-11-27 12:06:31,273 - __main__ - INFO - ============================================================
+2025-11-27 12:06:31,273 - __main__ - INFO - Database: airport_management_base
+2025-11-27 12:06:31,274 - __main__ - INFO - Host: localhost
+2025-11-27 12:06:31,274 - __main__ - INFO - User: root
+2025-11-27 12:06:31,274 - __main__ - INFO - ============================================================
+2025-11-27 12:06:31,483 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 12:06:31,535 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:06:31,546 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 12:06:32,087 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\packaging\\__init__.py', reloading
+2025-11-27 12:06:32,138 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PIL\\__init__.py', reloading
+2025-11-27 12:06:32,189 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pip\\__init__.py', reloading
+2025-11-27 12:06:32,235 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyarrow\\__init__.py', reloading
+2025-11-27 12:06:32,261 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pydeck\\__init__.py', reloading
+2025-11-27 12:06:32,299 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PyQt5\\__init__.py', reloading
+2025-11-27 12:06:32,337 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\PySide6\\__init__.py', reloading
+2025-11-27 12:06:32,368 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\referencing\\__init__.py', reloading
+2025-11-27 12:06:32,402 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\referencing\\_core.py', reloading
+2025-11-27 12:06:32,480 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\shiboken6\\__init__.py', reloading
+2025-11-27 12:06:32,540 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\smmap\\__init__.py', reloading
+2025-11-27 12:06:32,573 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\streamlit\\__init__.py', reloading
+2025-11-27 12:06:32,832 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-27 12:06:34,171 - __main__ - INFO - ============================================================
+2025-11-27 12:06:34,173 - __main__ - INFO - Starting Airport Management System
+2025-11-27 12:06:34,173 - __main__ - INFO - ============================================================
+2025-11-27 12:06:34,174 - __main__ - INFO - Database: airport_management_base
+2025-11-27 12:06:34,175 - __main__ - INFO - Host: localhost
+2025-11-27 12:06:34,177 - __main__ - INFO - User: root
+2025-11-27 12:06:34,179 - __main__ - INFO - ============================================================
+2025-11-27 12:06:34,438 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-27 12:06:34,495 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:06:34,502 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-27 12:06:40,402 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:06:40] "GET / HTTP/1.1" 200 -
+2025-11-27 12:06:43,111 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:06:43] "GET /login/employee HTTP/1.1" 200 -
+2025-11-27 12:06:45,268 - __main__ - INFO -  Employee logged in: gojo@gmail.com
+2025-11-27 12:06:45,270 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:06:45] "[32mPOST /login/employee HTTP/1.1[0m" 302 -
+2025-11-27 12:06:45,404 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:06:45] "GET /manager/dashboard HTTP/1.1" 200 -
+2025-11-27 12:06:49,255 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:06:49] "GET /track/flights HTTP/1.1" 200 -
+2025-11-27 12:07:46,607 - __main__ - INFO -  User logged out: ujjwal anand
+2025-11-27 12:07:46,610 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:07:46] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-27 12:07:46,645 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:07:46] "GET / HTTP/1.1" 200 -
+2025-11-27 12:07:50,301 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:07:50] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-27 12:07:52,126 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-27 12:07:52,129 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:07:52] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-27 12:07:52,246 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:07:52] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 12:08:02,773 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:08:02] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 12:08:17,703 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:08:17] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 12:08:49,198 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:08:49] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 12:10:29,045 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:29] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 12:10:34,480 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:34] "[32mPOST /checkout/26 HTTP/1.1[0m" 302 -
+2025-11-27 12:10:34,521 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:34] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 12:10:37,560 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:37] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 12:10:40,606 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:40] "[32mPOST /checkout/26 HTTP/1.1[0m" 302 -
+2025-11-27 12:10:40,631 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:40] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 12:10:47,716 - __main__ - INFO -  Booking confirmed: ID 7, Flight 26, Seats 6
+2025-11-27 12:10:47,718 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:47] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 12:10:47,792 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:47] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 12:10:50,825 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:10:50] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 12:11:08,126 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:11:08] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 12:15:26,739 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:15:26] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 12:15:32,803 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:15:32] "[32mPOST /checkout/26 HTTP/1.1[0m" 302 -
+2025-11-27 12:15:32,832 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:15:32] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 12:15:57,257 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:15:57] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 12:16:04,356 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:04] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 12:16:09,828 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:09] "GET /checkout/26 HTTP/1.1" 200 -
+2025-11-27 12:16:15,506 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:15] "[32mPOST /checkout/26 HTTP/1.1[0m" 302 -
+2025-11-27 12:16:15,531 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:15] "GET /process-payment HTTP/1.1" 200 -
+2025-11-27 12:16:22,375 - __main__ - INFO -  Booking confirmed: ID 8, Flight 26, Seats 6
+2025-11-27 12:16:22,377 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:22] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-27 12:16:22,451 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:22] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-27 12:16:25,855 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:25] "GET /search/flights HTTP/1.1" 200 -
+2025-11-27 12:16:34,177 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:16:34] "POST /search/flights HTTP/1.1" 200 -
+2025-11-27 21:19:19,997 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\ok\\air_dbms1\\air_dbms\\app.py', reloading
+2025-11-27 21:19:20,000 - werkzeug - INFO -  * Detected change in 'C:\\Users\\alanp\\Desktop\\ok\\air_dbms1\\air_dbms\\app.py', reloading
+2025-11-27 21:19:20,390 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-28 23:23:01,946 - __main__ - INFO - ============================================================
+2025-11-28 23:23:01,947 - __main__ - INFO - Starting Airport Management System
+2025-11-28 23:23:01,947 - __main__ - INFO - ============================================================
+2025-11-28 23:23:01,947 - __main__ - INFO - Database: airport_management_base
+2025-11-28 23:23:01,947 - __main__ - INFO - Host: localhost
+2025-11-28 23:23:01,947 - __main__ - INFO - User: root
+2025-11-28 23:23:01,947 - __main__ - INFO - ============================================================
+2025-11-28 23:23:02,056 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-28 23:23:02,087 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-28 23:23:02,088 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-28 23:23:02,103 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-28 23:23:02,597 - __main__ - INFO - ============================================================
+2025-11-28 23:23:02,599 - __main__ - INFO - Starting Airport Management System
+2025-11-28 23:23:02,599 - __main__ - INFO - ============================================================
+2025-11-28 23:23:02,599 - __main__ - INFO - Database: airport_management_base
+2025-11-28 23:23:02,600 - __main__ - INFO - Host: localhost
+2025-11-28 23:23:02,600 - __main__ - INFO - User: root
+2025-11-28 23:23:02,600 - __main__ - INFO - ============================================================
+2025-11-28 23:23:02,703 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-28 23:23:02,725 - werkzeug - WARNING -  * Debugger is active!
+2025-11-28 23:23:02,729 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-29 09:39:43,265 - __main__ - INFO - ============================================================
+2025-11-29 09:39:43,266 - __main__ - INFO - Starting Airport Management System
+2025-11-29 09:39:43,266 - __main__ - INFO - ============================================================
+2025-11-29 09:39:43,266 - __main__ - INFO - Database: airport_management_base
+2025-11-29 09:39:43,266 - __main__ - INFO - Host: localhost
+2025-11-29 09:39:43,266 - __main__ - INFO - User: root
+2025-11-29 09:39:43,267 - __main__ - INFO - ============================================================
+2025-11-29 09:39:43,384 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-29 09:39:43,422 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.20.61.222:5000
+2025-11-29 09:39:43,422 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-29 09:39:43,447 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-29 09:39:44,042 - __main__ - INFO - ============================================================
+2025-11-29 09:39:44,042 - __main__ - INFO - Starting Airport Management System
+2025-11-29 09:39:44,042 - __main__ - INFO - ============================================================
+2025-11-29 09:39:44,043 - __main__ - INFO - Database: airport_management_base
+2025-11-29 09:39:44,043 - __main__ - INFO - Host: localhost
+2025-11-29 09:39:44,043 - __main__ - INFO - User: root
+2025-11-29 09:39:44,043 - __main__ - INFO - ============================================================
+2025-11-29 09:39:44,136 - __main__ - INFO - [SUCCESS] Database connection pool initialized successfully
+2025-11-29 09:39:44,156 - werkzeug - WARNING -  * Debugger is active!
+2025-11-29 09:39:44,160 - werkzeug - INFO -  * Debugger PIN: 119-742-662
+2025-11-29 09:39:46,438 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:39:46] "GET / HTTP/1.1" 200 -
+2025-11-29 09:39:48,869 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:39:48] "GET /login/passenger HTTP/1.1" 200 -
+2025-11-29 09:39:50,179 - __main__ - INFO -  Passenger logged in: gojo@gmail.com
+2025-11-29 09:39:50,181 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:39:50] "[32mPOST /login/passenger HTTP/1.1[0m" 302 -
+2025-11-29 09:39:50,263 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:39:50] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-29 09:39:51,725 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:39:51] "GET /search/flights HTTP/1.1" 200 -
+2025-11-29 09:40:02,714 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:02] "POST /search/flights HTTP/1.1" 200 -
+2025-11-29 09:40:13,464 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:13] "POST /search/flights HTTP/1.1" 200 -
+2025-11-29 09:40:20,651 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:20] "GET /checkout/11 HTTP/1.1" 200 -
+2025-11-29 09:40:24,054 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:24] "[32mPOST /checkout/11 HTTP/1.1[0m" 302 -
+2025-11-29 09:40:24,119 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:24] "GET /process-payment HTTP/1.1" 200 -
+2025-11-29 09:40:30,918 - __main__ - INFO -  Booking confirmed: ID 9, Flight 11, Seats 1
+2025-11-29 09:40:30,919 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:30] "[32mPOST /process-payment HTTP/1.1[0m" 302 -
+2025-11-29 09:40:30,961 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:30] "GET /passenger/dashboard HTTP/1.1" 200 -
+2025-11-29 09:40:42,754 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:42] "[32mGET /process-payment HTTP/1.1[0m" 302 -
+2025-11-29 09:40:42,797 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:42] "GET /search/flights HTTP/1.1" 200 -
+2025-11-29 09:40:43,877 - werkzeug - INFO - 127.0.0.1 - - [29/Nov/2025 09:40:43] "GET /checkout/11 HTTP/1.1" 200 -

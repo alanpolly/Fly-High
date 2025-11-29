@@ -1,0 +1,28 @@
+2025-11-26 14:35:20,923 - __main__ - INFO - ============================================================
+2025-11-26 14:35:20,923 - __main__ - INFO - Starting Airport Management System
+2025-11-26 14:35:20,923 - __main__ - INFO - ============================================================
+2025-11-26 14:35:20,923 - __main__ - INFO - Database: airport_management_base
+2025-11-26 14:35:20,924 - __main__ - INFO - Host: localhost
+2025-11-26 14:35:20,924 - __main__ - INFO - User: root
+2025-11-26 14:35:20,924 - __main__ - INFO - ============================================================
+2025-11-26 14:35:21,443 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-11-26 14:35:21,443 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-11-26 14:35:21,443 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-11-26 14:35:21,700 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.2:5000
+2025-11-26 14:35:21,700 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 14:35:21,720 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-11-26 14:35:22,285 - __main__ - INFO - ============================================================
+2025-11-26 14:35:22,285 - __main__ - INFO - Starting Airport Management System
+2025-11-26 14:35:22,286 - __main__ - INFO - ============================================================
+2025-11-26 14:35:22,286 - __main__ - INFO - Database: airport_management_base
+2025-11-26 14:35:22,286 - __main__ - INFO - Host: localhost
+2025-11-26 14:35:22,286 - __main__ - INFO - User: root
+2025-11-26 14:35:22,286 - __main__ - INFO - ============================================================
+2025-11-26 14:35:22,460 - mysql.connector - INFO - package: mysql.connector.plugins
+2025-11-26 14:35:22,461 - mysql.connector - INFO - plugin_name: caching_sha2_password
+2025-11-26 14:35:22,461 - mysql.connector - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2025-11-26 14:35:22,706 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 14:35:22,709 - werkzeug - INFO -  * Debugger PIN: 122-460-466

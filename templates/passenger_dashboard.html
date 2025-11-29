@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passenger Dashboard - FLY HIGH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #0f3460;
+            --accent: #e94560;
+            --light: #f4f4f4;
+            --text: #16213e;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+            min-height: 100vh;
+            color: var(--text);
+        }
+
+        .navbar {
+            background-color: var(--primary) !important;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 24px;
+            color: var(--accent) !important;
+        }
+
+        .dashboard-container {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .btn-primary-custom {
+            background-color: var(--accent);
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 12px 25px;
+            margin-right: 10px;
+            margin-bottom: 20px;
+        }
+
+        .btn-primary-custom:hover {
+            background-color: #d63a52;
+            color: white;
+        }
+
+        .btn-cancel {
+            background-color: #dc3545;
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 5px 12px;
+            font-size: 12px;
+        }
+
+        .btn-cancel:hover {
+            background-color: #c82333;
+            color: white;
+        }
+
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .card-header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary)) !important;
+            border-radius: 10px 10px 0 0;
+            color: white !important;
+            font-weight: 700;
+            border: none;
+        }
+
+        .badge-confirmed {
+            background-color: #28a745;
+        }
+
+        .badge-cancelled {
+            background-color: #dc3545;
+        }
+
+        .badge-completed {
+            background-color: #17a2b8;
+        }
+
+        .table {
+            margin-bottom: 0;
+        }
+
+        .table-responsive {
+            border-radius: 10px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">✈️ FLY HIGH</a>
+            <div class="navbar-nav ms-auto">
+                <span class="navbar-text text-white me-3">Welcome, <strong>{{ session.user_name }}</strong>!</span>
+                <a class="btn btn-light btn-sm" href="{{ url_for('logout') }}">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <a href="javascript:history.back()" class="btn btn-secondary btn-sm mb-3">← Back</a>
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <!-- Refund Success Modal -->
+        {% if session.get('cancellation_refund') %}
+        <div class="modal fade show d-block" id="refundModal" tabindex="-1" style="background-color: rgba(0,0,0,0.5);">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header" style="background: linear-gradient(135deg, var(--accent) 0%, #c73249 100%); color: white; border: none;">
+                        <h5 class="modal-title">💰 Refund Processed</h5>
+                        <button type="button" class="btn-close btn-close-white" onclick="location.reload()"></button>
+                    </div>
+                    <div class="modal-body text-center py-5">
+                        <h3 style="color: var(--accent); margin-bottom: 20px;">✅ Cancellation Successful</h3>
+                        <p style="color: #666; margin-bottom: 30px;">Your booking has been cancelled.</p>
+                        
+                        <div style="background-color: var(--light); padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                            <p style="color: #999; margin-bottom: 5px; font-size: 14px;">Refund Amount</p>
+                            <h2 style="color: var(--accent); margin: 0; font-weight: 700;">₹{{ session['cancellation_refund']['refund_amount']|int }}</h2>
+                            <p style="color: #999; margin-top: 5px; font-size: 12px;">{{ session['cancellation_refund']['refund_percentage'] }}% of original price</p>
+                        </div>
+
+                        <p style="color: #666; font-size: 14px; margin-bottom: 5px;">Booking ID: <strong>#{{ session['cancellation_refund']['booking_id'] }}</strong></p>
+                        <p style="color: #999; font-size: 13px;">Refund will be credited to your original payment method within 5-7 business days.</p>
+                    </div>
+                    <div class="modal-footer border-0" style="background-color: var(--light);">
+                        <button type="button" class="btn btn-primary" onclick="location.reload()" style="background-color: var(--accent); border: none;">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <h2>✈️ My Dashboard</h2>
+
+        <div class="row mb-4">
+            <div class="col-md-12">
+                <a href="{{ url_for('search_flights') }}" class="btn btn-primary-custom">🔍 Search & Book Flights</a>
+                <a href="{{ url_for('track_flights') }}" class="btn btn-primary-custom">📍 Track My Flights</a>
+                <a href="{{ url_for('airports_list') }}" class="btn btn-primary-custom">🌍 View Airports</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h4 class="mb-0">📋 My Bookings</h4>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Flight</th>
+                                <th>Route</th>
+                                <th>Departure</th>
+                                <th>Arrival</th>
+                                <th>Seats</th>
+                                <th>Total Price</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% if bookings %}
+                                {% for booking in bookings %}
+                                <tr>
+                                    <td><strong>#{{ booking.booking_id }}</strong></td>
+                                    <td>{{ booking.flight_number if booking.flight_number else 'N/A' }}</td>
+                                    <td>{{ booking.source if booking.source else 'N/A' }} → {{ booking.destination if booking.destination else 'N/A' }}</td>
+                                    <td>{{ booking.departure_time.strftime('%d-%m-%Y %H:%M') if booking.departure_time else 'N/A' }}</td>
+                                    <td>{{ booking.arrival_time.strftime('%d-%m-%Y %H:%M') if booking.arrival_time else 'N/A' }}</td>
+                                    <td>{{ booking.num_seats if booking.num_seats else 1 }}</td>
+                                    <td>₹{{ booking.total_price if booking.total_price else booking.price }}</td>
+                                    <td>
+                                        {% if booking.status == 'Confirmed' %}
+                                            <span class="badge badge-confirmed">Confirmed</span>
+                                        {% elif booking.status == 'Cancelled' %}
+                                            <span class="badge badge-cancelled">Cancelled</span>
+                                        {% elif booking.status == 'Completed' %}
+                                            <span class="badge badge-completed">Completed</span>
+                                        {% else %}
+                                            <span class="badge bg-secondary">{{ booking.status }}</span>
+                                        {% endif %}
+                                    </td>
+                                    <td>
+                                        {% if booking.status == 'Confirmed' %}
+                                            <button type="button" class="btn btn-cancel" data-bs-toggle="modal" data-bs-target="#cancelModal{{ booking.booking_id }}">Cancel</button>
+                                            
+                                            <!-- Cancel Confirmation Modal for this booking -->
+                                            <div class="modal fade" id="cancelModal{{ booking.booking_id }}" tabindex="-1">
+                                                <div class="modal-dialog modal-dialog-centered">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header" style="background: linear-gradient(135deg, #dc3545 0%, #c82333 100%); color: white; border: none;">
+                                                            <h5 class="modal-title">⚠️ Cancel Booking</h5>
+                                                            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            <h6 style="color: var(--primary); margin-bottom: 15px;">Are you sure you want to cancel this booking?</h6>
+                                                            
+                                                            <div style="background-color: var(--light); padding: 15px; border-radius: 8px; margin-bottom: 15px;">
+                                                                <p style="margin: 0 0 5px 0; color: #666; font-size: 13px;">Flight: <strong>{{ booking.flight_number }}</strong></p>
+                                                                <p style="margin: 0 0 5px 0; color: #666; font-size: 13px;">Route: <strong>{{ booking.source }} → {{ booking.destination }}</strong></p>
+                                                                <p style="margin: 0 0 5px 0; color: #666; font-size: 13px;">Departure: <strong>{{ booking.departure_time.strftime('%d-%m-%Y %H:%M') if booking.departure_time else 'N/A' }}</strong></p>
+                                                                <p style="margin: 0; color: #666; font-size: 13px;">Original Price: <strong>₹{{ booking.total_price if booking.total_price else booking.price }}</strong></p>
+                                                            </div>
+
+                                                            <div style="background-color: #fff3cd; border-left: 4px solid #ffc107; padding: 12px; border-radius: 5px; margin-bottom: 15px;">
+                                                                <p style="margin: 0; color: #856404; font-size: 13px;">
+                                                                    <strong>Refund Policy:</strong><br>
+                                                                    • 24+ hours before: 95% refund<br>
+                                                                    • 12-24 hours before: 85% refund<br>
+                                                                    • 6-12 hours before: 75% refund<br>
+                                                                    • Less than 6 hours: 50% refund
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Keep Booking</button>
+                                                            <form method="post" action="{{ url_for('passenger_cancel_booking', booking_id=booking.booking_id) }}" style="display:inline;">
+                                                                <button type="submit" class="btn btn-danger">Cancel Booking & Get Refund</button>
+                                                            </form>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        {% else %}
+                                            <button class="btn btn-cancel" disabled>-</button>
+                                        {% endif %}
+                                    </td>
+                                </tr>
+                                {% endfor %}
+                            {% else %}
+                                <tr>
+                                    <td colspan="9" class="text-center text-muted" style="padding: 40px 20px;">
+                                        <p>📭 No bookings found. <a href="{{ url_for('search_flights') }}">Start by searching for flights!</a></p>
+                                    </td>
+                                </tr>
+                            {% endif %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

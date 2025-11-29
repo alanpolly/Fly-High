@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FLY HIGH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #0f3460;
+            --accent: #e94560;
+            --light: #f4f4f4;
+            --text: #16213e;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+            min-height: 100vh;
+            color: var(--text);
+        }
+
+        .navbar {
+            background-color: var(--primary) !important;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 24px;
+            color: var(--accent) !important;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            max-width: 900px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .flight-info {
+            background-color: var(--light);
+            border-left: 4px solid var(--accent);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .flight-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .flight-time {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .flight-route {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .price-section {
+            background-color: white;
+            border: 2px solid var(--accent);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .total-price {
+            border-top: 2px solid var(--accent);
+            padding-top: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 15px;
+        }
+
+        .form-control, .form-select {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 0.2rem rgba(233, 69, 96, 0.25);
+        }
+
+        .btn-checkout {
+            background-color: var(--accent);
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 12px 30px;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .btn-checkout:hover {
+            background-color: #d63a52;
+            color: white;
+        }
+
+        .btn-back {
+            background-color: var(--secondary);
+            border: none;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .btn-back:hover {
+            background-color: #0a1f3d;
+            color: white;
+        }
+
+        .seats-warning {
+            color: #dc3545;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">✈️ FLY HIGH</a>
+            <div class="navbar-nav ms-auto">
+                <span class="navbar-text text-white me-3">Welcome, {{ session.user_name }}</span>
+                <a class="btn btn-light btn-sm" href="{{ url_for('logout') }}">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <a href="javascript:history.back()" class="btn btn-back">← Back</a>
+
+        <h1>🎫 Flight Checkout</h1>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <!-- Flight Information -->
+        <div class="flight-info">
+            <div class="flight-details">
+                <div>
+                    <div class="flight-time">{{ flight.departure_time.strftime('%H:%M') }} - {{ flight.arrival_time.strftime('%H:%M') }}</div>
+                    <div class="flight-route">{{ flight.source }} → {{ flight.destination }}</div>
+                    <div class="flight-route"><strong>{{ flight.flight_number }}</strong> • {{ flight.airline_name }}</div>
+                </div>
+                <div class="text-end">
+                    <div class="flight-time">₹{{ flight.price }}</div>
+                    <div class="flight-route">per seat</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Booking Form -->
+        <form method="POST" class="booking-form">
+            <!-- Seat Selection -->
+           <div class="mb-4">
+            <label for="num_seats" class="form-label">Number of Seats</label>
+            <select class="form-select" id="num_seats" name="num_seats" required onchange="calculateTotal()">
+                <option value="">Select number of seats</option>
+                
+                {% for i in range(1, min(7, max_seats + 1)) %}
+                    <option value="{{ i }}">{{ i }} Seat{{ 's' if i > 1 else '' }}</option>
+                {% endfor %}
+            </select>
+            
+            {% if max_seats == 0 %}
+                <div class="text-danger mt-2">❌ Sold Out</div>
+            {% elif max_seats < 6 %}
+                <div class="text-warning mt-2 small">⚠️ Hurry! Only {{ max_seats }} seats left.</div>
+            {% endif %}
+        </div>
+
+            <!-- Price Summary -->
+            <div class="price-section">
+                <div class="price-row">
+                    <span>Base Price (per seat):</span>
+                    <span id="base-price">₹{{ flight.price }}</span>
+                </div>
+                <div class="price-row">
+                    <span>Number of Seats:</span>
+                    <span id="seat-count">1</span>
+                </div>
+                <div class="price-row total-price">
+                    <span>Total Price:</span>
+                    <span id="total-price">₹{{ flight.price }}</span>
+                </div>
+            </div>
+
+            <!-- Payment Method Selection -->
+            <div class="mb-4">
+                <label class="form-label">Payment Method</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" id="payment_card" name="payment_method" value="card" checked>
+                    <label class="form-check-label" for="payment_card">
+                        💳 Credit/Debit Card
+                    </label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" id="payment_upi" name="payment_method" value="upi">
+                    <label class="form-check-label" for="payment_upi">
+                        📱 UPI
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-checkout">Proceed to Payment →</button>
+        </form>
+    </div>
+
+    <script>
+        const basePrice = {{ flight.price }};
+        const maxSeats = {{ max_seats }};
+
+        function calculateTotal() {
+            const numSeats = parseInt(document.getElementById('num_seats').value) || 1;
+            const total = basePrice * numSeats;
+            
+            document.getElementById('seat-count').textContent = numSeats;
+            document.getElementById('total-price').textContent = '₹' + total.toFixed(2);
+        }
+
+        // Set initial value
+        if (document.getElementById('num_seats').value === '') {
+            document.getElementById('num_seats').value = '1';
+            calculateTotal();
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

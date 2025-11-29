@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - FLY HIGH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #0f3460;
+            --accent: #e94560;
+            --light: #f4f4f4;
+            --text: #16213e;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+            min-height: 100vh;
+            color: var(--text);
+        }
+
+        .navbar {
+            background-color: var(--primary) !important;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 24px;
+            color: var(--accent) !important;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+            max-width: 700px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .amount-box {
+            background: linear-gradient(135deg, var(--accent) 0%, #c73249 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(233, 69, 96, 0.3);
+        }
+
+        .amount-box h3 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .amount-box .amount {
+            font-size: 48px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: var(--primary);
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+
+        .form-control, .form-select {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 10px 12px;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 0.2rem rgba(233, 69, 96, 0.25);
+        }
+
+        .payment-section {
+            background-color: var(--light);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .payment-section.active {
+            background-color: #e8f5ff;
+            border-left: 4px solid var(--accent);
+            padding-left: 16px;
+        }
+
+        .btn-submit {
+            background-color: var(--accent);
+            border: none;
+            color: white;
+            font-weight: 600;
+            padding: 12px 30px;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        .btn-submit:hover {
+            background-color: #d63a52;
+            color: white;
+        }
+
+        .btn-back {
+            background-color: var(--secondary);
+            border: none;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .btn-back:hover {
+            background-color: #0a1f3d;
+            color: white;
+        }
+
+        .row-inline {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 15px;
+        }
+
+        .payment-info {
+            font-size: 13px;
+            color: #666;
+            margin-top: 8px;
+        }
+
+        .checkbox-custom {
+            display: flex;
+            align-items: center;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: white;
+            border-radius: 5px;
+        }
+
+        .checkbox-custom input {
+            margin-right: 10px;
+        }
+
+        .checkbox-custom label {
+            margin: 0;
+            cursor: pointer;
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">✈️ FLY HIGH</a>
+            <div class="navbar-nav ms-auto">
+                <span class="navbar-text text-white me-3">{{ session.user_name }}</span>
+                <a class="btn btn-light btn-sm" href="{{ url_for('logout') }}">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <a href="javascript:history.back()" class="btn btn-back">← Back</a>
+
+        <h1>💳 Secure Payment</h1>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                        {{ message }}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <!-- Amount to Pay -->
+        <div class="amount-box">
+            <h3>Amount to Pay</h3>
+            <p class="amount">₹{{ checkout_data.total_price|int }}</p>
+            <small>{{ checkout_data.num_seats }} Seat{{ 's' if checkout_data.num_seats > 1 else '' }} • Flight {{ checkout_data.flight_id }}</small>
+        </div>
+
+        <!-- Payment Form -->
+        <form method="POST">
+            {% if payment_method == 'card' %}
+                <!-- Card Payment Section -->
+                <div class="payment-section active">
+                    <h5>💳 Credit/Debit Card</h5>
+
+                    <div class="mb-3">
+                        <label for="card_holder" class="form-label">Cardholder Name</label>
+                        <input type="text" class="form-control" id="card_holder" name="card_holder" placeholder="John Doe" required>
+                        <div class="payment-info">Name as it appears on your card</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="card_number" class="form-label">Card Number</label>
+                        <input type="text" class="form-control" id="card_number" name="card_number" 
+                               placeholder="1234 5678 9012 3456" maxlength="19" required
+                               onkeyup="formatCardNumber(this)">
+                        <div class="payment-info">16-digit card number</div>
+                    </div>
+
+                    <div class="row-inline">
+                        <div>
+                            <label for="card_expiry" class="form-label">Expiry Date</label>
+                            <input type="text" class="form-control" id="card_expiry" name="card_expiry" 
+                                   placeholder="MM/YY" maxlength="5" required
+                                   onkeyup="formatExpiry(this)">
+                            <div class="payment-info">MM/YY format</div>
+                        </div>
+                        <div>
+                            <label for="card_cvv" class="form-label">CVV</label>
+                            <input type="text" class="form-control" id="card_cvv" name="card_cvv" 
+                                   placeholder="123" maxlength="4" required>
+                            <div class="payment-info">3-4 digits</div>
+                        </div>
+                    </div>
+
+                    <div class="checkbox-custom">
+                        <input type="checkbox" id="save_card" name="save_card">
+                        <label for="save_card">Save this card for future bookings</label>
+                    </div>
+                </div>
+
+            {% elif payment_method == 'upi' %}
+                <!-- UPI Payment Section -->
+                <div class="payment-section active">
+                    <h5>📱 UPI Payment</h5>
+
+                    <div class="mb-3">
+                        <label for="upi_id" class="form-label">UPI ID</label>
+                        <input type="text" class="form-control" id="upi_id" name="upi_id" 
+                               placeholder="yourname@upi" required>
+                        <div class="payment-info">Format: yourname@bank (e.g., john123@okhdfcbank)</div>
+                    </div>
+
+                    <div class="alert alert-info">
+                        <small>You will be redirected to your UPI app to complete the payment securely.</small>
+                    </div>
+                </div>
+            {% endif %}
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-submit">
+                💰 Pay ₹{{ checkout_data.total_price|int }} Now
+            </button>
+        </form>
+
+        <!-- Security Info -->
+        <div class="alert alert-light mt-4" style="border-left: 4px solid var(--accent);">
+            <small>
+                <strong>🔒 Secure & Encrypted:</strong> All payment information is encrypted and processed securely. 
+                We never store your full card details.
+            </small>
+        </div>
+    </div>
+
+    <script>
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\s/g, '');
+            let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+            input.value = formattedValue;
+        }
+
+        function formatExpiry(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.substring(0, 2) + '/' + value.substring(2, 4);
+            }
+            input.value = value;
+        }
+
+        // Validate form on submit
+        // Validate form on submit
+document.querySelector('form').addEventListener('submit', function(e) {
+    let isValid = true;
+    const method = '{{ payment_method }}';
+
+    if (method === 'card') {
+        const cardNumber = document.getElementById('card_number').value.replace(/\s/g, '');
+        // CHANGED: Added alert to tell you WHY it failed
+        if (cardNumber.length !== 16 || !/^\d+$/.test(cardNumber)) {
+            alert('⚠️ TEST MODE: Enter exactly 16 digits for card number (e.g. 1111222233334444)');
+            isValid = false;
+        }
+        const expiry = document.getElementById('card_expiry').value;
+        if (!/^\d{2}\/\d{2}$/.test(expiry)) {
+            alert('⚠️ TEST MODE: Expiry must be MM/YY (e.g. 12/25)');
+            isValid = false;
+        }
+    } 
+    // ... rest of the code ...
+    if (!isValid) {
+        e.preventDefault(); // This stops the booking if data is invalid
+    }
+});
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLY HIGH - Airport Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a1a2e;
+            --secondary: #0f3460;
+            --accent: #e94560;
+            --light: #f4f4f4;
+            --text: #16213e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 100%);
+            min-height: 100vh;
+            color: var(--text);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .navbar {
+            background-color: var(--primary) !important;
+            border-bottom: 3px solid var(--accent);
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 28px;
+            color: var(--accent) !important;
+            letter-spacing: 2px;
+        }
+
+        .container-hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100vh - 80px);
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero-title {
+            color: white;
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-subtitle {
+            color: #ddd;
+            font-size: 20px;
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        .portal-row {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .portal-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 380px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border-top: 5px solid var(--accent);
+        }
+
+        .portal-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+        }
+
+        .portal-card.passenger {
+            border-top-color: #3498db;
+        }
+
+        .portal-card.employee {
+            border-top-color: #27ae60;
+        }
+
+        .portal-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .portal-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .portal-description {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn-primary-custom {
+            background-color: var(--accent);
+            border: none;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .btn-primary-custom:hover {
+            background-color: #d63a52;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .btn-secondary-custom {
+            background-color: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+            padding: 10px 22px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .btn-secondary-custom:hover {
+            background-color: var(--accent);
+            color: white;
+        }
+
+        .feature-section {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px 20px;
+            margin-top: 60px;
+            border-radius: 15px;
+            color: white;
+        }
+
+        .feature-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 30px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .feature-item {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid rgba(233, 69, 96, 0.3);
+        }
+
+        .feature-item-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .feature-item-text {
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 60px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 36px;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .portal-row {
+                flex-direction: column;
+                padding: 0 10px;
+            }
+
+            .portal-card {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="/">✈️ FLY HIGH</a>
+        </div>
+    </nav>
+
+    <div class="container-hero">
+        <h1 class="hero-title">FLY HIGH</h1>
+        <p class="hero-subtitle">Your Gateway to Seamless Air Travel</p>
+
+        <div class="portal-row">
+            <!-- Passenger Portal -->
+            <div class="portal-card passenger">
+                <div class="portal-icon">👤</div>
+                <h3 class="portal-title">Passenger</h3>
+                <p class="portal-description">
+                    Book flights, track your bookings, manage your travel preferences, and enjoy exclusive deals
+                </p>
+                <div class="button-group">
+                    <a href="{{ url_for('login_passenger') }}" class="btn-primary-custom">Login</a>
+                    <a href="{{ url_for('register_passenger') }}" class="btn-secondary-custom">Create Account</a>
+                </div>
+            </div>
+
+            <!-- Employee Portal -->
+            <div class="portal-card employee">
+                <div class="portal-icon">👨‍✈️</div>
+                <h3 class="portal-title">Employee</h3>
+                <p class="portal-description">
+                    Manage operations, view flight details, track passenger bookings, and handle administrative tasks
+                </p>
+                <div class="button-group">
+                    <a href="{{ url_for('login_employee') }}" class="btn-primary-custom">Login</a>
+                    <a href="{{ url_for('register_employee') }}" class="btn-secondary-custom">Register</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="feature-section">
+            <h3 class="feature-title">✨ Why FLY HIGH?</h3>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-item-icon">🛫</div>
+                    <div class="feature-item-text">Easy Booking</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-item-icon">📍</div>
+                    <div class="feature-item-text">Real-time Tracking</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-item-icon">💳</div>
+                    <div class="feature-item-text">Secure Payment</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-item-icon">🔄</div>
+                    <div class="feature-item-text">Easy Cancellation</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-item-icon">🌍</div>
+                    <div class="feature-item-text">Global Coverage</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-item-icon">🔒</div>
+                    <div class="feature-item-text">Secure & Safe</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 FLY HIGH - Airport Management System. All rights reserved.</p>
+        <p><small>Your trusted partner in air travel management</small></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
